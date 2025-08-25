@@ -1,0 +1,1304 @@
+NAZW;STROP;GRUB;SPAG;SYMBOL;SERIA;HOR;HORU;HORSACZ;OPIS;G_WLGT;G_STNGRUN;G_WER;G_ID;G_IL
+9;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+9;0,1;3,5;3,6;Ps;18;;;;piasek œredni, jasnobr¹zowy;w;szg;XID;0,4;
+9;3,6;1,6;5,2;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;tpl;XIVD;;0,05
+9;5,2;;5,2;;;;;;;;;;;
+10;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+10;0,1;1,5;1,6;Ps;18;;;;piasek œredni, jasnoszaro-jasnobr¹zowy;w;szg;XID;0,4;
+10;1,6;0,9;2,5;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVE;;0,15
+10;2,5;1,1;3,6;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+10;3,6;;3,6;;;;;;;;;;;
+11;0;0,3;0,3;PH;3;;;;piasek próchniczny, czarny;w;;;;
+11;0,3;0,5;0,8;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;w;mpl;XIVH;;0,6
+11;0,8;0,6;1,4;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;w;pl;XIVG;;0,35
+11;1,4;1,1;2,5;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;tpl;XIVD;;0,1
+11;2,5;7,5;10;M;32;;;;margiel, kremowy;mw;ST;XIVA;;
+11;10;;10;;;;;;;;;;;
+12;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+12;0,1;0,9;1;Ps+Pi;18;;;;piasek œredni, jasnobr¹zowy z domieszk¹ py³u;w/m;szg;XID;0,4;
+12;1;0,6;1,6;Gpi;19;;;;glina pylasta, szara;w;tpl;XC;;0,15
+12;1,6;2,5;4,1;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+12;4,1;;4,1;;;;;;;;;;;
+13;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+13;1,6;1;2,6;KWg(Pg)+KR//KW(Ps);31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu i zwietrzelin¹;w;pl;XIVG;;0,35
+13;0,1;1,5;1,6;Ps;18;;;;piasek œredni, jasnobr¹zowy;w;szg;XID;0,4;
+13;2,6;0,9;3,5;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, szaro-br¹zowa z domieszk¹ rumoszu;mw;tpl;XIVE;;0,15
+13;3,5;;3,5;;;;;;;;;;;
+14;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+14;1,6;1,4;3;KWg(Pg)+KR//KW(Ps);31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu i zwietrzelin¹;w;pl;XIVG;;0,35
+14;0,1;1,5;1,6;Ps;18;1,5;1,5;;piasek œredni, jasnobr¹zowy;w/nw;szg;XID;0,4;
+14;3;0,6;3,6;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, szaro-br¹zowa z domieszk¹ rumoszu;mw;tpl;XIVD;;0,1
+14;3,6;;3,6;;;;;;;;;;;
+15;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+15;4;0,6;4,6;KWg(Gpi);31;;;;zwietrzelina gliniasta, be¿owa;w;pl;XIVG;;0,4
+15;5,1;0,9;6;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;w;pl;XIVG;;0,4
+15;6;0,6;6,6;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;w;tpl;XIVD;;0,1
+15;0,1;3,9;4;KW(Pr)+KR+KWg(Pi);32;1,5;1,5;;zwietrzelina, jasnobr¹zowa z domieszk¹ rumoszu z domieszk¹ zwietrzeliny gliniastej;w/nw;szg;XIVB;0,4;
+15;4,6;0,5;5,1;KW(Ps)+KR+KWg(Pi);32;4,6;;;zwietrzelina, jasnobr¹zowa z domieszk¹ rumoszu i zwietrzeliny gliniastej;nw;szg;XIVB;0,4;
+15;6,6;;6,6;;;;;;;;;;;
+16;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+16;0,7;0,8;1,5;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVE;;0,2
+16;0,1;0,6;0,7;KWg(Pg)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVE;;0,2
+16;1,5;;1,5;;;;;;;;;;;
+17;0;0,2;0,2;Gb;3;;;;gleba, brunatno-czarna;w;;;;
+17;0,2;1,5;1,7;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw/w;pl;XIVF;;0,25
+17;1,7;1,1;2,8;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+17;2,8;;2,8;;;;;;;;;;;
+18;0;0,2;0,2;Gb;3;;;;gleba, czarna;w;;;;
+18;0,2;0,2;0,4;Ps;18;;;;piasek œredni, jasnobr¹zowy;w;szg;XID;0,4;
+18;1;0,6;1,6;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVE;;0,22
+18;0,4;0,6;1;KWg(Pg)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVE;;0,2
+18;1,6;;1,6;;;;;;;;;;;
+19;0;0,2;0,2;Gb;3;;;;gleba, czarna;w;;;;
+19;1,4;1,1;2,5;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;w;pl;XIVG;;0,35
+19;0,2;0,4;0,6;Ps;18;;;;piasek œredni, jasnobr¹zowy;w;szg;XID;0,4;
+19;0,6;0,8;1,4;KWg(Pg)//KW(Ps)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa przewarstwiona zwietrzelin¹ z domieszk¹ rumoszu;w;tpl;XIVE;;0,15
+19;2,5;;2,5;;;;;;;;;;;
+22;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+22;11,1;0,9;12;Pg;20;;;;piasek gliniasty, br¹zowy;w;pl;IXF;;0,35
+22;0,1;11;11,1;Ps;18;;;;piasek œredni, jasno¿ó³ty;w;szg;XID;0,4;
+22;12;;12;;;;;;;;;;;
+23;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+23;0,5;0,9;1,4;KWg(Gpi);31;;;;zwietrzelina gliniasta, be¿owa;mw;tpl;XIVD;;0,1
+23;0,1;0,4;0,5;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;w;pl;XIVF;;0,3
+23;1,4;0,6;2;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, kremowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+23;2;8;10;M;32;;;;margiel, kremowy;mw;ST;XIVA;;
+23;10;;10;;;;;;;;;;;
+24;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+24;0,1;1,1;1,2;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;w;pl;XIVG;;0,35
+24;1,2;1,5;2,7;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, kremowa z domieszk¹ rumoszu;mw;tpl;XIVD;;0,1
+24;2,7;;2,7;;;;;;;;;;;
+25;0;0,3;0,3;PH;3;;;;piasek próchniczny, czarny;w;;;;
+25;0,3;11,7;12;Ps;4;1,8;1,8;;piasek œredni, jasno¿ó³ty;w/nw;szg;IB;0,5;
+25;12;;12;;;;;;;;;;;
+26;0;0,1;0,1;Gb;3;;;;gleba, brunatna;w;;;;
+26;3;0,6;3,6;Ps;4;;;;piasek œredni, jasnoszary;nw;ln;ID;0,22;
+26;1,35;0,65;2;Pd/Ps;4;;;;piasek drobny, jasnobr¹zowy na pograniczu piasku œredniego;w/nw;szg;IB;0,53;
+26;0,5;0,85;1,35;Ps;4;;;;piasek œredni, br¹zowy;mw/w;szg;IC;0,36;
+26;2;1;3;Ps;4;1,8;1,8;;piasek œredni, jasnoszary;nw;szg;IC;0,38;
+26;3,6;0,45;4,05;Ps;4;;;;piasek œredni, jasnoszary;nw;szg;IC;0,38;
+26;4,05;1,25;5,3;Ps;4;;;;piasek œredni, jasnoszary;nw;szg;IB;0,6;
+26;5,3;1,4;6,7;Ps;4;;;;piasek œredni, jasnoszary;nw;zg;IA;0,69;
+26;6,7;0,25;6,95;Ps;4;;;;piasek œredni, jasnoszary;nw;szg;IC;0,41;
+26;6,95;1,4;8,35;Ps;4;;;;piasek œredni, jasnoszary;nw;szg;IB;0,63;
+26;8,35;0,6;8,95;Ps;4;;;;piasek œredni, jasnoszary;nw;zg;IA;0,71;
+26;8,95;1,05;10;Ps;4;;;;piasek œredni, jasnoszary;nw;zg;IA;0,77;
+26;10;0,6;10,6;Ps;4;;;;piasek œredni, jasnoszary;nw;zg;IA;0,66;
+26;0,1;0,4;0,5;Ps/Pg+K;4;;;;piasek œredni, ciemnobr¹zowy na pograniczu piasku gliniastego z domieszk¹ okruchów skalnych;mw/w;szg;IB;0,64;
+26;10,6;0,5;11,1;Gp+¯;5;;;;glina piaszczysta + ¿wir, szara;w;pl;IID;;0,29
+26;11,1;1,4;12,5;Pi/Gpi//Ps;5;;;;py³, szary na pograniczu gliny pylastej przewarstwiony piaskiem œrednim;mw;tpl;IIB;;0,09
+26;12,5;0,6;13,1;Pi/Gpi+¯;5;;;;py³, szary na pograniczu gliny pylastej z domieszk¹ ¿wiru;mw;tpl;IIA;;0,02
+26;13,1;2,4;15,5;Pi/Gpi+¯;5;;;;py³, szary na pograniczu gliny pylastej z domieszk¹ ¿wiru;mw;tpl;IIB;;0,14
+26;15,5;;15,5;;;;;;;;;;;
+27;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+27;0,1;0,6;0,7;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;w;mpl;XIVH;;0,6
+27;0,7;0,5;1,2;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVD;;0,1
+27;1,2;2,9;4,1;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, kremowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+27;4,1;;4,1;;;;;;;;;;;
+28;0;0,3;0,3;Gb;3;;;;gleba, br¹zowa;mw;;;;
+28;0,3;0,5;0,8;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, kremowa z domieszk¹ rumoszu;mw;tpl;XIVD;;0,05
+28;0,8;0,9;1,7;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, kremowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+28;1,7;;1,7;;;;;;;;;;;
+29;0;0,3;0,3;Gb;3;;;;gleba;w;;;;
+29;0,3;0,4;0,7;KWg(Pi);31;;;;zwietrzelina gliniasta, kremowa;mw;tpl;XIVD;;0,1
+29;0,7;0,6;1,3;KWg(Pi);31;;;;zwietrzelina gliniasta, kremowa;mw;tpl;XIVC;;0
+29;1,3;0,8;2,1;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, kremowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+29;2,1;;2,1;;;;;;;;;;;
+30;0;0,4;0,4;Gb;3;;;;gleba;w;;;;
+30;0,4;0,4;0,8;KWg(Pi);31;;;;zwietrzelina gliniasta, kremowa;mw;tpl;XIVD;;0,1
+30;0,8;0,4;1,2;KWg(Pi);31;;;;zwietrzelina gliniasta, kremowa;mw;tpl;XIVC;;0
+30;1,2;0,7;1,9;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, kremowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+30;1,9;;1,9;;;;;;;;;;;
+31;0;0,6;0,6;Gb;3;;;;gleba;w;;;;
+31;0,6;0,3;0,9;KWg(Pi);31;;;;zwietrzelina gliniasta, kremowa;mw;tpl;XIVD;;0,1
+31;0,9;0,5;1,4;KWg(Pi);31;;;;zwietrzelina gliniasta, kremowa;mw;tpl;XIVC;;0
+31;1,4;;1,4;;;;;;;;;;;
+32;0;0,4;0,4;Gb;3;;;;gleba;w;;;;
+32;0,4;0,6;1;KWg(Pi);31;;;;zwietrzelina gliniasta, br¹zowa;mw;tpl;XIVC;;0
+32;1;1,3;2,3;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, br¹zowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+32;2,3;;2,3;;;;;;;;;;;
+33;0;0,6;0,6;Gb;3;;;;gleba;w;;;;
+33;1,5;0,6;2,1;KWg(Pi)/KW(¯);31;;;;zwietrzelina gliniasta, br¹zowa na pograniczu zwietrzeliny;mw;tpl;XIVC;;0
+33;0,6;0,9;1,5;KWg(Pi/Gpi);31;;;;zwietrzelina gliniasta, br¹zowa;mw/w;pl;XIVF;;0,25
+33;2,1;;2,1;;;;;;;;;;;
+34;0;0,6;0,6;Gb;3;;;;gleba;w;;;;
+34;0,6;1,1;1,7;KWg(Pi);31;;;;zwietrzelina gliniasta, br¹zowa;mw;tpl;XIVC;;0
+34;1,7;2,6;4,3;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, br¹zowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+34;4,3;;4,3;;;;;;;;;;;
+35;0;0,3;0,3;Gb;3;;;;gleba;w;;;;
+35;1,5;0,5;2;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;w;pl;XIVG;;0,4
+35;0,3;0,8;1,1;Gpi/Pi+K;8;;;;glina pylasta, br¹zowa na pograniczu py³u z domieszk¹ kamieni;;tpl/pl;VID;;0,25
+35;1,1;0,4;1,5;KWg(Gpi);31;;;;zwietrzelina gliniasta, jasnobr¹zowa;mw;tpl;XIVC;;0
+35;2;1,6;3,6;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, br¹zowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+35;3,6;;3,6;;;;;;;;;;;
+36;0;0,3;0,3;Gb;3;;;;gleba;w;;;;
+36;0,8;0,6;1,4;Gp+K;8;;;2;glina piaszczysta + kamienie, br¹zowa;w;tpl/pl;VID;;0,25
+36;0,3;0,5;0,8;Gz+K;8;;;1;glina zwiêz³a, br¹zowa z domieszk¹ kamieni;w;tpl/pl;VID;;0,25
+36;2,6;0,6;3,2;KWg(Gpi);31;;;;zwietrzelina gliniasta, br¹zowa;mw;tpl;XIVD;;0,1
+36;2;0,6;2,6;KWg(Ipi);31;;;;zwietrzelina gliniasta, br¹zowa;mw;tpl;XIVD;;0,1
+36;1,4;0,6;2;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, br¹zowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+36;3,2;;3,2;;;;;;;;;;;
+37;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+37;0,1;1,3;1,4;Gpi+K;8;;;;glina pylasta, jasnobr¹zowa z domieszk¹ okruchów skalnych;w;pl;VIE;;0,35
+37;1,4;0,1;1,5;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, kremowa z domieszk¹ rumoszu;mw;tpl;XIVD;;0,05
+37;1,5;;1,5;;;;;;;;;;;
+38;0;0,2;0,2;Gb;3;;;;gleba, czarna;w;;;;
+38;0,2;1,2;1,4;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;w;mpl;XIVH;;0,6
+38;1,4;0,2;1,6;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, bia³a z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+38;1,6;;1,6;;;;;;;;;;;
+39;0;0,1;0,1;Gb;3;;;;gleba;w;;;;
+39;0,1;0,4;0,5;KWg(Gpi);31;;;;zwietrzelina gliniasta, br¹zowa;w;pl;XIVG;;0,35
+39;0,5;0,2;0,7;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, br¹zowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+39;0,7;;0,7;;;;;;;;;;;
+40;0;0,9;0,9;Pi+H+K;8;;;;py³, br¹zowy z domieszk¹ humusu i okruchów skalnych;w;pl;VID;;0,3
+40;0,9;0,2;1,1;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, br¹zowa z domieszk¹ rumoszu;mw/s;zw;XIVC;;-0,64
+40;1,1;;1,1;;;;;;;;;;;
+41;1,2;3,3;4,5;Gpi+K;8;;;;glina pylasta, jasnobr¹zowa z domieszk¹ okruchów skalnych;w;pl;VIE;;0,35
+41;4,5;1,3;5,8;Gpi//Pi+K;8;;;;glina pylasta, jasnobr¹zowa przewarstwiona py³em z domieszk¹ okruchów skalnych;w;tpl;VIC;;0,2
+41;0;1,2;1,2;Pip+K;8;;;;py³ piaszczysty, jasnobr¹zowy z domieszk¹ okruchów skalnych;w;tpl;VIB;;0,1
+41;5,8;1,2;7;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, br¹zowa z domieszk¹ rumoszu;mw;zw;XIVC;;-0,35
+41;7;;7;;;;;;;;;;;
+42;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+42;0,1;1,3;1,4;Pg//Ps;8;;;;piasek gliniasty, jasnobr¹zowy przewarstwiony piaskiem œrednim;mw;tpl;VIC;;0,2
+42;1,4;1,2;2,6;Pip//Ps+K;8;;;;py³ piaszczysty, jasnobr¹zowy przewarstwiony piaskiem œrednim z domieszk¹ okruchów skalnych;mw;tpl;VIC;;0,2
+42;2,6;1,4;4;KWg(Pg)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVE;;0,15
+43;0;0,2;0,2;Gb;3;;;;gleba, czarna;w;;;;
+43;0,2;0,4;0,6;Gpi+K;8;;;;glina pylasta, br¹zowa z domieszk¹ okruchów skalnych;w;mpl;VIF;;0,6
+43;1,3;1,3;2,6;Gpi+K//Pip;8;;;;glina pylasta z domieszk¹ okruchóe skalnych przewarstwiona py³em piaszczystym, br¹zowa;w;mpl;VIF;;0,6
+43;0,6;0,7;1,3;Gpi//Pi+K;8;;;;glina pylasta, przewarstwiona py³em z domieszk¹ okruchów skalnych, br¹zowa;mw;tpl;VIB;;0,1
+43;2,6;0,9;3,5;Gpi//Pi+K;8;;;;glina pylasta, przewarstwiona py³em z domieszk¹ okruchów skalnych, kremowo-br¹zowa;mw;tpl;VIB;;0,1
+43;3,5;;3,5;;;;;;;;;;;
+44;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+44;0,1;0,6;0,7;Gpi+K;8;;;;glina pylasta, jasnobr¹zowa z domieszk¹ okruchów skalnych;w;pl;VIE;;0,35
+44;0,7;0,5;1,2;Gpi//Pi+K;8;;;;glina pylasta, przewarstwiona py³em z domieszk¹ okruchów skalnych, szaro-kremowa;mw;tpl;VIB;;0,1
+44;1,2;6,5;7,7;Pi//Gpi+K;8;;;;py³ przewarstwiony glin¹ pylast¹ z domieszk¹ okruchów skalnych, kremowy;mw;tpl;VIA;;0,05
+44;7,7;;7,7;;;;;;;;;;;
+45;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+45;0,1;1,1;1,2;Gp+K;10;;;;glina piaszczysta, jasnobr¹zowa z domieszk¹ okruchów skalnych;w;pl;VIE;;0,4
+45;1,2;0,8;2;Gpi//Ppi+K;10;;;;glina pylasta przewarstwiona piaskiem pylastym z domieszk¹ okruchów skalnych, jasnobr¹zowa;w;mpl;VIF;;0,6
+45;4,3;0,7;5;Gpi+K;10;;;;glina pylasta z domieszk¹ okruchów skalnych, jasnobr¹zowa;w;pl;VIE;;0,35
+45;9;3;12;Gpi//Pi+K;10;;;;glina pylasta przewarstwiona py³em z domieszk¹ okruchów skalnych, kremowa;w;tpl;VIC;;0,22
+45;2;2,3;4,3;Gpi//Ppi+K;10;;;;glina pylasta przewarstwiona piaskiem pylastym z domieszk¹ okruchów kalnych, jasnobr¹zowa;w;tpl;VIC;;0,2
+45;5;4;9;Gpi+K;10;;;5;glina pylasta z domieszk¹ okruchów skalnych, kremowo-szara;w;tpl;VIB;;0,1
+45;12;;12;;;;;;;;;;;
+46;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+46;3,7;1,7;5,4;Pi+K;10;;;;py³, jasnobr¹zowy z domieszk¹ okruchów skalnych;w;mpl;VIF;;0,6
+46;0,1;3,6;3,7;Ps;4;1,6;1,6;;piasek œredni;w/nw;szg;IC;0,4;
+46;5,4;0,6;6;Pi+K;10;5,4;0,1;;py³, jasnobr¹zowy z domieszk¹ okruchów skalnych;w;tpl;VIB;;0,1
+46;6;5;11;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVD;;0,1
+46;11;;11;;;;;;;;;;;
+47;0;0,5;0,5;Gb;3;;;;gleba;w;;;;
+47;0,5;0,45;0,95;Ps;4;1,5;1,5;;piasek œredni, jasnobr¹zowy;mw;zg;IA;0,73;
+47;0,95;0,35;1,3;Ps;4;;;;piasek œredni, jasnobr¹zowy;w;szg;IB;0,59;
+47;1,3;1;2,3;Ps;4;;;;piasek œredni, jasnobr¹zowy;w/nw;zg;IA;0,77;
+47;2,3;0,65;2,95;Ps;4;;;;piasek œredni, jasnobr¹zowy;nw;zg;IA;0,65;
+47;2,95;0,95;3,9;Ps;4;;;;piasek œredni, jasnobr¹zowy;nw;szg;IC;0,42;
+47;3,9;0,8;4,7;Ps;4;;;;piasek œredni, jasnobr¹zowy;nw;szg;IB;0,55;
+47;4,7;1;5,7;Ps;4;;;;piasek œredni, jasnobr¹zowy;nw;szg;IC;0,48;
+47;5,7;2,55;8,25;Ps;4;;;;piasek œredni, zó³to-szary;nw;zg;IA;0,72;
+47;8,25;0,75;9;Ps;4;;;;piasek œredni, zó³to-szary;nw;zg;IA;0,8;
+47;9;1,25;10,25;Ps;4;;;;piasek œredni, zó³to-szary;nw;zg;IA;0,69;
+47;12,05;1,95;14;Ps;4;;;;piasek œredni, jasnoszary;nw;szg;IB;0,54;
+47;10,25;0,65;10,9;Ps//Ppi;4;;;;piasek œredni, jasno-szary przewarstwiony piaskiem pylastym;nw;szg;IC;0,41;
+47;11,5;0,55;12,05;Pi/Gpi;5;12,05;;;py³, jasnoszary na pograniczu gliny pylastej;mw;tpl;IIC;;0,23
+47;10,9;0,6;11,5;Pi/Pip;5;;;;py³, jasnoszary na pograniczu py³u piaszczystego;mw;tpl;IIB;;0,07
+47;14;;14;;;;;;;;;;;
+48;3,6;1,2;4,8;Pip//Pg;5;;;;py³ piaszczysty, jasnoszary przewarstwiony piaskiem gliniastym;m;mpl;IIF;;0,7
+48;4,8;0,7;5,5;Pi+H+K;5;;;;py³, szary z domieszk¹ humusu i okruchów skalnych;m;pl/mpl;IIF;;0,5
+48;5,5;2,2;7,7;Gpi+K;10;;;;glina pylasta, br¹zowa z domieszk¹ okruchów skalnych;m;pl/mpl;VIF;;0,5
+48;2,1;1,5;3,6;Pd/Pg;4;2,1;2,1;;piasek drobny, jasnoszaro-br¹zowy na pograniczu piasku gliniastego;nw;szg;IC;0,4;
+48;0,9;1,2;2,1;Ps;4;;;;piasek œredni, jasnoszary;w;szg;IC;0,4;
+48;0;0,9;0,9;Ps/Pd;4;;;;piasek œredni, jasnobr¹zowy na pograniczu piasku drobnego;w;szg;IC;0,4;
+48;7,7;1;8,7;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVD;;0,1
+48;8,7;0,3;9;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+48;9;;9;;;;;;;;;;;
+49;1,4;0,4;1,8;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+49;0;1,4;1,4;KWg(Gpi/Gpiz);31;;;;zwietrzelina gliniasta, jasnobr¹zowa;mw;tpl;XIVD;;0,1
+49;1,8;;1,8;;;;;;;;;;;
+50;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+50;0,1;0,9;1;Pi+K;10;;;;py³, jasnobr¹zowy z domieszk¹ okruchów skalnych;w;mpl/pl;VIF;;0,5
+50;1;0,5;1,5;Pi+K;10;;;;py³, jasnobr¹zowy z domieszk¹ okruchów skalnych;mw;tpl;VIC;;0,15
+50;1,5;3,5;5;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, jasnobrazowa z domieszk¹ rumoszu;mw;tpl;XIVD;;0,05
+50;5;1,5;6,5;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, jasnobrazowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+50;6,5;0,7;7,2;KR+KWg(Pip);32;;;;rumosz, bia³y z domieszk¹ zwietrzeliny gliniastej;s;-;XIVA;;
+50;7,2;;7,2;;;;;;;;;;;
+51;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+51;0,1;0,75;0,85;Ps;4;2,3;2,3;;piasek œredni, jasnobr¹zowy;w;ln;ID;0,15;
+51;2,15;0,7;2,85;Ps;4;;;;piasek œredni, jasnobr¹zowy;w/nw;ln;ID;0,32;
+51;6,05;0,65;6,7;Pi;5;;;;py³, szary;w;pl;IIE;;0,46
+51;6,7;0,3;7;Ps;4;6,7;;;piasek œredni, szary;nw;ln;ID;0,24;
+51;7;0,9;7,9;Pi+H;5;;;;py³, szary z domieszk¹ humusu;w;pl;IIE;;0,4
+51;8,4;0,35;8,75;Pi+H;5;;;;py³, szary z domieszk¹ humusu;w;pl;IIE;;0,45
+51;8,75;0,55;9,3;Ps;4;8,75;;;piasek œredni, szary;nw;ln;ID;0,2;
+51;0,85;1,3;2,15;Ps;4;;;;piasek œredni, jasnobr¹zowy;w;szg;IC;0,46;
+51;2,85;0,8;3,65;Ps;4;;;;piasek œredni, jasnobr¹zowy;nw;szg;IC;0,41;
+51;3,65;1,1;4,75;Ps;4;;;;piasek œredni, jasnobr¹zowy;nw;szg;IB;0,53;
+51;4,75;0,6;5,35;Ps;4;;;;piasek œredni, jasnobr¹zowy;nw;szg;IC;0,41;
+51;5,7;0,35;6,05;Ps;4;5,7;;;piasek œredni, jasnobr¹zowy;nw;szg;IC;0,37;
+51;12,1;0,85;12,95;Ps;4;12,1;;;piasek œredni, szary;nw;szg;IC;0,48;
+51;14,45;1,05;15,5;Ps;4;;;;piasek œredni, szary;nw;zg;IA;0,66;
+51;13,7;0,75;14,45;Ps//Pi;4;13,7;;;piasek œredni, szary przewarstwiony py³em;nw;szg;IC;0,46;
+51;12,95;0,75;13,7;Gp+¯;5;;;;glina piaszczysta z domieszk¹ ¿wiru, szara;w;tpl;IIB;;0,14
+51;7,9;0,5;8,4;Pi;5;;;;py³, szary;w;tpl;IIC;;0,19
+51;9,3;0,7;10;PiH;5;;;;py³ próchniczy, ciemnoszary;w;pl;IID;;0,34
+51;10;0,75;10,75;PiH;5;;;;py³ próchniczy, ciemnoszary;w;tpl;IIC;;0,16
+51;10,75;0,45;11,2;PiH;5;;;;py³ próchniczy, ciemnoszary;w;tpl;IIC;;0,24
+51;11,2;0,4;11,6;PiH;5;;;;py³ próchniczy, ciemnoszary;w;tpl;IIB;;0,13
+51;11,6;0,5;12,1;PiH;5;;;;py³ próchniczy, ciemnoszary;w;tpl;IIC;;0,24
+51;5,35;0,35;5,7;Pip//Ps;5;;;;py³ piaszczysty, jasnobr¹zowy przewarstwiony piaskiem œrednim;mw;tpl;IIB;;0,06
+51;15,5;0,5;16;Gp+¯;17;;;;glina piaszczysta z domieszk¹ ¿wiru, szara;w;tpl;XIID;;0,15
+51;16;0,5;16,5;Gpiz;17;;;;glina pylasta zwiêz³a, szara;w;tpl;XIID;;0,15
+51;16,5;;16,5;;;;;;;;;;;
+52;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+52;0,1;0,3;0,4;Pg+K;8;;;;piasek gliniasty, jasnobr¹zowy z domieszk¹ okruchów skalnych;w;mpl;VIF;;0,6
+52;0,4;0,6;1;Pg+K;8;;;;piasek gliniasty, jasnobr¹zowy z domieszk¹ okruchów skalnych;w;pl/tpl;VID;;0,3
+52;1;0,7;1,7;Pg+K;8;;;;piasek gliniasty, jasnobr¹zowy z domieszk¹ okruchów skalnych;mw;tpl;VIC;;0,15
+52;1,7;4,4;6,1;KWg(Pg)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVD;;0,05
+52;6,1;;6,1;;;;;;;;;;;
+53;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+53;0,1;0,9;1;Pg+K;8;;;;piasek gliniasty, jasnobr¹zowy z domieszk¹ okruchów skalnych;w;mpl;VIF;;0,6
+53;1;0,7;1,7;Pg+K;8;;;;piasek gliniasty, jasnobr¹zowy z domieszk¹ okruchów skalnych;w;tpl;VIC;;0,15
+53;1,7;0,9;2,6;KWg(Pg)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVD;;0,05
+53;2,6;0,4;3;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, bia³a z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+53;3;;3;;;;;;;;;;;
+54;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+54;0,1;0,9;1;Pg+K;10;;;0,1;piasek gliniasty, jasnobr¹zowy z domieszk¹ okruchów skalnych;w;pl/mpl;VIF;;0,5
+54;1;0,9;1,9;KWg(Pg)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;tpl;XIVE;;0,15
+54;1,9;0,4;2,3;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, bia³a z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+54;2,3;;2,3;;;;;;;;;;;
+55;0;0,3;0,3;Gb;3;;;;gleba;w;;;;
+55;0,3;0,6;0,9;KWg(Gp)+KR;31;;;;zwietrzelina gliniasta, br¹zowa z domieszk¹ rumoszu;w;tpl;XIVE;;0,15
+55;0,9;1,3;2,2;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, br¹zowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0
+55;2,2;;2,2;;;;;;;;;;;
+56;0,2;1,8;2;KWg(Gp/Pg)+KR;31;;;0,5;zwietrzelina gliniasta, br¹zowo-¿ó³ta z domieszk¹ rumoszu;w;pl;XIVG;;0,4
+56;0;0,2;0,2;Gp+K;8;;;;glina piaszczysta, br¹zowa z domieszk¹ okruchów skalnych;mw;tpl;VIC;;0,2
+56;2;;2;;;;;;;;;;;
+57;0,3;1,3;1,6;KWg(Gp/Pg)+KR;31;;;0,6;zwietrzelina gliniasta, br¹zowo-¿ó³ta z domieszk¹ rumoszu;w;mpl;XIVH;;0,55
+57;0;0,3;0,3;Gp+K;8;;;;glina piaszczysta, br¹zowa z domieszk¹ okruchów skalnych;mw;tpl;VIC;;0,2
+57;1,6;;1,6;;;;;;;;;;;
+58;0;0,2;0,2;Gb;3;;;;gleba, czarna;w;;;;
+58;0,2;0,8;1;Pg//Ps;8;;;;piasek gliniasty, jasnobr¹zowy przewarstwiony piaskiem œrednim;w;mpl;VIF;;0,6
+58;1;0,7;1,7;Pg+K;8;;;;piasek gliniasty, jasnobr¹zowy z domieszk¹ okruchów skalnych;w;pl;VIE;;0,4
+58;1,7;1,7;3,4;KWg(Gpiz)+KR//KWg(Pi);31;;;;zwietrzelina gliniasta, br¹zowo-be¿owa z domieszk¹ rumoszu przewarstwiona zwietrzelin¹ gliniast¹;mw;tpl;XIVE;;0,15
+58;4,6;2,4;7;KWg(Pi);31;;;6,4;zwietrzelina gliniasta, be¿owa;mw;tpl;XIVD;;0,1
+58;3,4;1,2;4,6;KWg(Pi)+KR//KWg(Gpiz);31;;;;zwietrzelina gliniasta, be¿owo-br¹zowa z domieszk¹ rumoszu przewarstwiona zwietrzelin¹ gliniast¹;mw;tpl;XIVD;;0,1
+58;7;;7;;;;;;;;;;;
+59;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+59;0,1;0,65;0,75;Ps;4;1;1;;piasek œredni, szary;w;ln;ID;0,3;
+59;5,4;0,55;5,95;Ps+H;4;;;;piasek œredni, szary;nw;ln;ID;0,31;
+59;6,3;0,75;7,05;Pi+H;5;;;;py³, szary z domieszk¹ humusu;w;pl;IIE;;0,45
+59;7,95;1,05;9;Ps;4;;;;piasek œredni, jasnoszary;nw;ln;ID;0,31;
+59;9;0,4;9,4;Ps;4;;;;piasek œredni, jasnoszary;nw;ln;ID;0,34;
+59;9,4;0,45;9,85;Pi;5;;;;py³, szary;w;pl;IIE;;0,36
+59;0,75;1;1,75;Ps;4;;;;piasek œredni, szary;w/nw;zg;IA;0,66;
+59;1,75;0,5;2,25;Ps;4;;;;piasek œredni, szary;nw;szg;IB;0,5;
+59;2,25;0,8;3,05;Ps;4;;;;piasek œredni, szary;nw;szg;IB;0,55;
+59;3,05;0,6;3,65;Ps;4;;;;piasek œredni, szary;nw;szg;IC;0,47;
+59;3,65;1,25;4,9;Ps;4;;;;piasek œredni, szary;nw;szg;IC;0,4;
+59;4,9;0,5;5,4;Ps;4;;;;piasek œredni, szary;nw;szg;IC;0,45;
+59;7,05;0,9;7,95;Ps;4;7,05;;;piasek œredni, jasnoszary;nw;szg;IC;0,43;
+59;12,65;0,45;13,1;Ps;4;12,65;;;piasek œredni, szary;nw;szg;IC;0,46;
+59;5,95;0,35;6,3;Ps+H;4;;;;piasek œredni, szary;nw;szg;IC;0,38;
+59;10,75;1,65;12,4;Gpi;5;;;;glina pylasta, szara;w;pl;IID;;0,32
+59;9,85;0,35;10,2;Pi;5;;;;py³, szary;mw;tpl;IIB;;0,13
+59;10,2;0,55;10,75;Pi;5;;;;py³, szary;w;pl;IID;;0,32
+59;12,4;0,25;12,65;Pi;5;;;;py³, szary;mw;tpl;IIB;;0,13
+59;15,5;1;16,5;Gp+¯;17;;;;glina piaszczysta z domieszk¹ ¿wiru, szara;w;tpl;XIIC;;0,1
+59;13,1;2,4;15,5;Pg/Gp;17;;;;piasek gliniasty, szary na pograniczu gliny piaszczystej;mw;tpl;XIIA;;0
+59;16,5;;16,5;;;;;;;;;;;
+60;0;0,1;0,1;Gb;3;;;;gleba;w;;;;
+60;2;13;15;Ps;4;;;;piasek œredni, jasnoszary;nw;szg;IC;0,4;
+60;0,1;1,9;2;Ps+H;4;0,4;0,4;;Piasek œredni + humus, br¹zowy;w/nw;szg;IC;0,4;
+60;15;;15;;;;;;;;;;;
+61;0;0,2;0,2;Gb;3;;;;gleba, br¹zowa;w;;;;
+61;0,2;14,8;15;Ps;4;0,5;0,5;;piasek œredni, jasnoszary;w/nw;szg;IC;0,4;
+61;15;;15;;;;;;;;;;;
+62;0;0,1;0,1;Gb;3;;;;gleba, br¹zowa;w;;;;
+62;0,1;0,7;0,8;Ps;4;;;;piasek œredni, ciemno¿ó³ty;w;szg;IC;0,4;
+62;0,8;1,2;2;Ps;4;0,8;0,8;;piasek œredni, jasnoszary;nw;szg;IC;0,4;
+62;2;1,5;3,5;Gpi;5;;;;glina pylasta, szara;w;tpl/pl;IID;;0,25
+62;3,5;2,6;6,1;G+¯;17;;;;glina, szara z domieszk¹ ¿wiru;w;tpl;XIIC;;0,1
+62;6,1;4;10,1;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, be¿owo¿ó³ta z domieszk¹ rumoszu;mw;tpl;XIVD;;0,07
+62;10,1;;10,1;;;;;;;;;;;
+63;0;0,2;0,2;Gb;3;;;;gleba, szara;w;;;;
+63;0,2;2,3;2,5;Ps;4;0,4;0,4;;piasek œredni, br¹zowy;w/nw;szg;IC;0,4;
+63;6,5;8,5;15;G+K;17;;;;glina, szara z domieszk¹ kamieni;mw;tpl;XIIC;;0,11
+63;2,5;0,5;3;G+¯;17;;;;glina, szaro-br¹zowa z domieszk¹ ¿wiru;w;pl;XIIE;;0,3
+63;3;0,5;3,5;G+¯;17;;;;glina, szara z domieszk¹ ¿wiru;w;pl;XIIE;;0,32
+63;3,5;3;6,5;Gpi+K;17;;;;glina pylasta, br¹zowa z domieszk¹ kamieni;w;pl;XIIE;;0,32
+63;15;;15;;;;;;;;;;;
+64;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+64;0,1;0,85;0,95;Ps;4;1,6;1,6;;piasek œredni, jasnoszary;w;ln;ID;0,06;
+64;0,95;1,1;2,05;Ps;4;;;;piasek œredni, jasnoszary;w/nw;ln;ID;0,21;
+64;2,05;0,45;2,5;Ps;4;;;;piasek œredni, jasnoszary;nw;ln;ID;0,31;
+64;2,5;0,7;3,2;G;5;;;;glina, szara;w;pl;IIE;;0,43
+64;3,2;2,7;5,9;G+¯;17;;;;glina, szara z domieszk¹ ¿wiru;w;pl;XIIF;;0,37
+64;13;2;15;G;17;;;;glina, br¹zowo-szara;w;tpl/pl;XIIE;;0,25
+64;5,9;1,6;7,5;G+¯;17;;;;glina, szara z domieszk¹ ¿wiru;w;pl;XIIE;;0,26
+64;7,5;0,8;8,3;G+¯;17;;;;glina, szara z domieszk¹ ¿wiru;mw;tpl;XIID;;0,21
+64;8,3;0,5;8,8;G+¯;17;;;;glina, szaro-br¹zowa z domieszk¹ ¿wiru;w;pl;XIIE;;0,27
+64;8,8;0,45;9,25;G+¯;17;;;;glina, szaro-br¹zowa z domieszk¹ ¿wiru;mw;tpl;XIID;;0,21
+64;9,25;0,3;9,55;G+¯;17;;;;glina, br¹zowa z domieszk¹ ¿wiru;w;pl;XIIE;;0,27
+64;9,55;3,45;13;Pi;17;;;;py³, szaro-br¹zowy;mw;tpl;XIID;;0,19
+64;15;;15;;;;;;;;;;;
+65;0;0,2;0,2;Gb;3;;;;gleba, czarna;w;;;;
+65;1;0,5;1,5;Gpi+K;5;;;;glina pylasta, jasnobr¹zowa z domieszk¹ okruchów skalnych;w;pl;IIE;;0,4
+65;0,2;0,8;1;Ps;4;;;;piasek œredni, jasnoszary;w;szg;IC;0,4;
+65;1,5;1,6;3,1;Gpiz;5;;;;glina pylasta zwiêz³a, br¹zowa;w;tpl;IIB;;0,12
+65;3,1;0,9;4;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, be¿owo¿ó³ta z domieszk¹ rumoszu;mw;zw;XIVC;;0
+65;4;1,5;5,5;M;32;;;;margiel (silnie spêkany), kremowy;mw;ST/SM;XIVA;;
+65;5,5;4,5;10;M;32;;;;margiel, kremowy;mw;ST;XIVA;;
+65;10;;10;;;;;;;;;;;
+66;0;0,3;0,3;Gb;3;;;;gleba;w;;;;
+66;0,3;0,7;1;G;8;;;;glina, br¹zowa;w;tpl;VIC;;0,2
+66;1;1,2;2,2;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;zw;XIVC;;0
+66;2,2;;2,2;;;;;;;;;;;
+67;0;0,3;0,3;Gb;3;;;;gleba;w;;;;
+67;0,7;0,3;1;G;8;;;;glina, br¹zowa;mw;tpl;VIB;;0,1
+67;1;0,6;1,6;Gp+K;8;;;1,4;glina piaszczysta + kamienie, br¹zowa;w;tpl;VIC;;0,2
+67;0,3;0,4;0,7;Pip;8;;;;py³ piaszczysty, br¹zowy;mw;tpl;VIB;;0,1
+67;1,6;0,9;2,5;Pip;8;;;;py³ piaszczysty, br¹zowy;mw;tpl;VIA;;0,05
+67;2,5;0,7;3,2;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;pzw;XIVC;;0
+67;3,2;;3,2;;;;;;;;;;;
+68;0;0,3;0,3;Gb;3;;;;gleba;w;;;;
+68;1,1;0,4;1,5;G+K;8;;;1,5;glina z domieszk¹ kamieni, br¹zowa;w;tpl;VIC;;0,2
+68;0,3;0,8;1,1;Pi;8;;;;py³, jasnobr¹zowy;mw;pzw;VIA;;0
+68;1,5;0,8;2,3;KWg(Pi);31;;;;zwietrzelina gliniasta, jasnobr¹zowa;mw;zw;XIVC;;0
+68;2,3;;2,3;;;;;;;;;;;
+69;0;0,4;0,4;Gb;3;;;;gleba;w;;;;
+69;0,4;0,5;0,9;G;8;;;;glina, br¹zowa;mw/w;tpl;VIC;;0,15
+69;0,9;0,5;1,4;Pi;8;;;;py³, jasnobr¹zowy;mw;pzw;VIA;;0
+69;1,4;0,5;1,9;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;zw;XIVC;;0
+69;1,9;;1,9;;;;;;;;;;;
+70;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+70;1,7;1,2;2,9;KWg(G)+KR;24;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;w;mpl;XIIIH;;0,52
+70;0,1;0,9;1;Gpi+K;8;;;;glina pylasta, kremowa z domieszk¹ okruchów skalnych;w;tpl;VIB;;0,1
+70;1;0,7;1,7;Gpi+K;8;;;;glina pylasta, bia³a z domieszk¹ okruchów skalnych;mw;tpl;VIA;;0,05
+70;2,9;0,3;3,2;KR+KWg(Pi);24;;;;rumosz, bia³y z domieszk¹ zwietrzeliny gliniastej;s;;XIIIA;;
+70;3,2;;3,2;;;;;;;;;;;
+71;0;0,1;0,1;Gb+K;3;;;;gleba, br¹zowa z domieszk¹ okruchów skalnych;w;;;;
+71;0,1;1,3;1,4;Gpi+K;8;;;;glina pylasta, kremowa z domieszk¹ okruchów skalnych;w;pl/tpl;VID;;0,25
+71;1,4;1,1;2,5;Gpi+K;8;;;;glina pylasta, kremowa z domieszk¹ okruchów skalnych;w;tpl;VIC;;0,2
+71;2,5;2;4,5;Gpi+K;8;;;;glina pylasta, kremowa z domieszk¹ okruchów skalnych;mw;tpl;VIA;;0,05
+71;4,5;4,9;9,4;KWg(Pi)+KR;24;;;8;zwietrzelina gliniasta, bia³a z domieszk¹ rumoszu;mw;tpl;XIIID;;0,05
+71;9,4;;9,4;;;;;;;;;;;
+72;0;0,1;0,1;Pg+K;8;;;;piasek gliniasty, ciemnobr¹zowy z domieszk¹ okruchów skalnych;mw;tpl;VIC;;0,2
+72;0,1;0,9;1;KWg(Gpi)+KR;24;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;zw;XIIIC;;0
+72;1;;1;;;;;;;;;;;
+73;0;1,4;1,4;Ps+K;9;;;;piasek œredni, ciemnobr¹zowy z domieszk¹ okruchów skalnych;mw;szg;VA;0,4;
+73;1,4;0,2;1,6;KWg(Gpi)+KR;24;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;tpl;XIIIE;;0,1
+73;1,6;;1,6;;;;;;;;;;;
+74;0;1,5;1,5;Pd//Ps+K;9;;;;piasek drobny, ciemnobr¹zowy przewarstwiony piaskiem œrednim z domieszk¹ okruchów skalnych;mw;szg;VA;0,4;
+74;1,5;0,2;1,7;KWg(Gpi)+KR;24;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;tpl;XIIIE;;0,1
+74;1,7;;1,7;;;;;;;;;;;
+75;0,1;0,9;1;Pg/Gp+K;8;;;;piasek gliniasty, ciemnobr¹zowy na pograniczu gliny piaszczystej z domieszk¹ okruchów skalnych;mw;tpl;VIC;;0,2
+75;0;0,1;0,1;Ps+K;9;;;;piasek œredni, ciemnobr¹zowy z domieszk¹ okruchów skalnych;mw;szg;VA;0,4;
+75;1;6;7;KWg(Gpi)+KR;24;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;tpl;XIIIF;;0,2
+75;7;;7;;;;;;;;;;;
+76;0;3,7;3,7;KWg(Pi)+KR;24;;;;zwietrzelina gliniasta, bia³a z domieszk¹ rumoszu;w;tpl;XIIIE;;0,1
+76;3,7;;3,7;;;;;;;;;;;
+77;0;0,1;0,1;Gb+K;3;;;;gleba, czarna z domieszk¹ okruchów skalnych;w;;;;
+77;0,1;1,7;1,8;KWg(Gpi)+KR;24;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;tpl;XIIIF;;0,2
+77;1,8;;1,8;;;;;;;;;;;
+78;0;0,15;0,15;Gb;3;;;;gleba, czarna;w;;;;
+78;0,15;1,8;1,95;Ps;9;3,2;3,2;;piasek œredni, jasnobr¹zowy;w;ln;VB;0,29;
+78;1,95;0,3;2,25;Gpi;8;;;;glina pylasta, jasnobr¹zowa;w;pl;VIE;;0,44
+78;4,15;0,25;4,4;Gpi;8;;;;glina pylasta, br¹zowa;mw;tpl;VIC;;0,17
+78;4,4;0,35;4,75;Gpi;8;;;;glina pylasta, br¹zowa;w;pl;VID;;0,34
+78;4,75;0,5;5,25;Gpi;8;;;;glina pylasta, br¹zowa;mw;tpl;VIC;;0,16
+78;2,25;0,5;2,75;Pi;8;;;;py³, jasnobr¹zowy;mw;tpl;VIB;;0,14
+78;3,45;0,3;3,75;Pi;8;;;;py³, jasnoszaro-jasnobr¹zowy;mw;tpl;VIC;;0,21
+78;3,75;0,4;4,15;Pi;8;;;;py³, jasnoszaro-jasnobr¹zowy;mw;tpl;VIA;;0,03
+78;2,75;0,7;3,45;Pi//Pd;8;;;;py³, jasnobr¹zowy przewarstwiony piaskiem drobnym;mw;tpl;VIA;;0
+78;6,7;0,2;6,9;KW(Ppi/Pd);24;;;;zwietrzelina, kremowa;w;bzg;XIIIB;0,89;
+78;5,65;0,3;5,95;KWg(Gpi)+KR;24;;;;zwietrzelina gliniasta, kremowa z domieszk¹ rumoszu;mw;tpl;XIIIE;;0,13
+78;5,95;0,3;6,25;KWg(Gpi)+KR;24;;;;zwietrzelina gliniasta, kremowa z domieszk¹ rumoszu;w;pl;XIIIG;;0,26
+78;6,9;7,9;14,8;KWg(Gpi)+KR;24;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;tpl;XIIIE;;0,11
+78;5,25;0,4;5,65;KWg(Pi)+KR;24;;;;zwietrzelina gliniasta, br¹zowa z domieszk¹ rumoszu;mw;tpl;XIIIC;;0
+78;6,25;0,45;6,7;KWg(Pi)+KR;24;;;;zwietrzelina gliniasta, kremowa z domieszk¹ rumoszu;w;tpl;XIIID;;0,03
+78;14,8;;14,8;;;;;;;;;;;
+79;0;0,7;0,7;nB (G+K);1;;;;nasyp budowlany, kremowy;w;tpl;;;0,15
+79;4;0,4;4,4;G;8;;;;glina, br¹zowa;w;tpl;VIC;;0,15
+79;0,7;3,3;4;Ps;9;;;;piasek œredni, jasnoszary;w;szg;VA;0,4;
+79;4,4;1,4;5,8;KWg(Pi)+KR;24;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;pzw;XIIIC;;0
+79;5,8;;5,8;;;;;;;;;;;
+80;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+80;0,1;0,2;0,3;PH;3;;;;piasek próchniczny, czarny;w;;;;
+80;2,5;0,5;3;Gpiz;8;;;;glina pylasta zwiêz³a, jasnobr¹zowa;w;pl;VIE;;0,35
+80;3;0,5;3,5;G;8;;;;glina, jasnobr¹zowa;w;mpl;VIF;;0,6
+80;2;0,5;2,5;G;8;;;;glina, jasnobr¹zowa;w;tpl;VIC;;0,2
+80;3,5;1;4,5;Gpi;8;;;;glina pylasta, br¹zowo-szara;w;tpl;VIC;;0,15
+80;0,3;1,7;2;Ps;9;;;;piasek œredni, jasnobr¹zowy;w;szg;VA;0,4;
+80;4,5;0,6;5,1;KWg(Gpi)+KR;24;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;tpl;XIIIC;;0
+80;5,1;;5,1;;;;;;;;;;;
+81;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+81;0,4;0,6;1;Gpi;8;;;;glina pylasta, jasnobr¹zowa;w;pl;VIE;;0,35
+81;1;0,5;1,5;Gpi+K;8;;;;glina pylasta, jasnobr¹zowa z domieszk¹ okruchów skalnych;w;pl;VIE;;0,35
+81;0,1;0,3;0,4;Ps;9;;;;piasek œredni, szary;w;szg;VA;0,4;
+81;1,5;0,5;2;KWg(Pi)+KR;24;;;;zwietrzelina gliniasta, be¿owa z domieszk¹ rumoszu;mw;pzw;XIIIC;;0
+81;2;;2;;;;;;;;;;;
+82;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+82;0,3;0,8;1,1;Gpi+K;8;;;;glina pylasta, jasnobr¹zowa z domieszk¹ okruchów skalnych;w;pl;VIE;;0,35
+82;1,4;1,5;2,9;Gpi+K;8;;;;glina pylasta, jasnobr¹zowa z domieszk¹ okruchów skalnych;w;mpl;VIF;;0,6
+82;1,1;0,3;1,4;Gpi+K;8;;;;glina pylasta, jasnobr¹zowa z domieszk¹ okruchów skalnych;w;tpl;VIC;;0,2
+82;0,1;0,2;0,3;Ps;9;;;;piasek œredni, jasnobr¹zowy;w;szg;VA;0,4;
+82;2,9;0,4;3,3;KWg(Gz)+KR;31;;;;zwietrzelina gliniasta, jasnobr¹zowa z domieszk¹ rumoszu;mw;zw;XIVC;;0
+82;3,3;;3,3;;;;;;;;;;;
+83;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+83;0,4;1;1,4;Gpiz;8;;;;glina pylasta zwiêz³a, jasnobr¹zowa;w;pl;VIIC;;0,3
+83;0,1;0,3;0,4;Ps;9;;;;piasek œredni, jasnobr¹zowy;w;szg;VA;0,4;
+83;2,7;0,4;3,1;KWg(Gpi);31;;;;zwietrzelina gliniasta, jasnobe¿owa;mw;zw;XIVC;;-0,34
+83;1,4;1,3;2,7;KWg(Gpi)+KR;31;;;;zwietrzelina gliniasta, jasnobe¿owa z domieszk¹ rumoszu;mw;tpl;XIVD;;0,05
+83;3,1;;3,1;;;;;;;;;;;
+84;0;0,4;0,4;GbH;3;;;;gleba próchnicza, czarna;w;;;;
+84;0,4;0,75;1,15;Gpiz/Ipi;8;;;;glina pylasta zwiêz³a, ¿ó³ta na pograniczu i³u pylastego;mw;tpl;VIIB;;0,15
+84;1,15;0,7;1,85;Gpiz/Ipi;8;;;;glina pylasta zwiêz³a, ¿ó³ta na pograniczu i³u pylastego;w;pl;VIIC;;0,36
+84;1,85;1,05;2,9;Gpiz/Ipi;8;;;;glina pylasta zwiêz³a, ¿ó³ta na pograniczu i³u pylastego;w;pl;VIIC;;0,39
+84;2,9;0,65;3,55;Gpiz/Ipi;8;;;;glina pylasta zwiêz³a, br¹zowa na pograniczu i³u pylastego;w;pl;VIIC;;0,34
+84;3,55;0,7;4,25;Gpiz/Ipi;8;;;;glina pylasta zwiêz³a, br¹zowa na pograniczu i³u pylastego;mw/w;tpl;VIIB;;0,24
+84;4,25;2,1;6,35;Ipi;22;;;;i³ pylasty, szary;mw;tpl;XVIB;;0,08
+84;6,35;1,15;7,5;Ipi;22;;;;i³ pylasty, szary;mw;tpl;XVIB;;0,13
+84;7,5;1,05;8,55;Ipi;22;;;;i³ pylasty, szary;mw;tpl;XVIA;;0,02
+84;8,55;0,25;8,8;Ipi;22;;;;i³ pylasty, szary;mw;tpl;XVIB;;0,14
+84;8,8;0,35;9,15;Ipi;22;;;;i³ pylasty, szary;mw;tpl;XVIA;;0,01
+84;11,15;0,55;11,7;Ipi;22;;;;i³ pylasty, szary;mw;pzw;XVIA;;0
+84;11,7;0,3;12;Ipi;22;9,5;9,5;10,3;i³ pylasty, szary;mw;tpl;XVIB;;0,05
+84;9,15;0,55;9,7;Ipi//Ppi;22;;;;i³ pylasty, szary przewarstwiony piaskiem pylastym przewarstwiony piaskiem pylastym przewarstwiony piaskiem pylastym;mw;pzw;XVIA;;0
+84;9,7;1,45;11,15;Ipi//Ppi;22;;;;i³ pylasty, szary przewarstwiony piaskiem pylastym;mw;pzw;XVIA;;0
+84;12;;12;;;;;;;;;;;
+85;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+85;0,7;1,3;2;G;8;;;;glina, szara;w;tpl;VIC;;0,2
+85;3,1;0,5;3,6;Gpiz;8;;;;glina pylasta zwiêz³a, szara;w;pl;VIIC;;0,35
+85;2,5;0,6;3,1;Pg//G//Gp;8;;;;piasek gliniasty, szaro-br¹zowy przewarstwiony glin¹ i glin¹ pylast¹;w;tpl;VIB;;0,1
+85;0,1;0,6;0,7;Ps;9;;;;piasek œredni, jasnobr¹zowy;w/nw;szg;VA;0,4;
+85;2;0,5;2,5;Ps;9;;;;piasek œredni, jasnoszary;nw;szg;VA;0,4;
+85;3,6;1;4,6;Gpiz;22;;;;glina pylasta zwiêz³a, szara;w;tpl;XVIC;;0,15
+85;4,6;1,5;6,1;Ipi;22;;;;i³ pylasty, szary;w;tpl;XVIC;;0,15
+85;6,1;8,9;15;Ipi;22;0,2;0,2;;i³ pylasty, szary;w;tpl/pzw;XVIB;;0,05
+85;15;;15;;;;;;;;;;;
+86;0;0,1;0,1;Gb;3;3,1;3,1;;gleba, czarna;w;;;;
+86;0,1;3,2;3,3;Ps;4;;;;piasek œredni, jasno¿ó³ty;w/nw;szg;IC;0,4;
+86;3,3;1,5;4,8;Ps//Gpi;4;;;;piasek œredni, jasnobr¹zowy przewarstwiony glin¹ pylast¹;w/nw;szg;IC;0,4;
+86;4,8;1,2;6;Gpi//Gp//Ppi;17;;;;glina pylasta, szara przewarstwiona glin¹ piaszczyst¹ i piaskiem pylastym;w;tpl;XIID;;0,15
+86;6;1,8;7,8;Gpiz/Ipi//Ppi;17;;;;glina pylasta zwiêz³a, szara na pograniczu i³u pylastego przewarstwionego piaskiem pylastym;w;tpl;XIIC;;0,1
+86;7,8;;7,8;;;;;;;;;;;
+87;0;0,2;0,2;Gb;3;;;;gleba, czarna;w;;;;
+87;0,2;4,1;4,3;Ps;4;0,7;0,7;;piasek œredni, szary;w/nw;szg;IC;0,4;
+87;4,3;0,7;5;G;17;;;;glina, szara;mw;tpl;XIIC;;0,1
+87;6;3;9;Gp//Gpi;17;;;;glina piaszczysta, szara przewarstwiona glin¹ pylast¹;mw;tpl;XIIC;;0,1
+87;5;1;6;Gpi//Pd;17;;;;glina pylasta, szara przewarstwiona piaskiem drobnym;mw;tpl;XIIC;;0,1
+87;9;3;12;GpzH;17;;;;glina piaszczysta zwiêz³a próchniczna, ciemnoszara;mw;tpl;XIIC;;0,11
+87;12;;12;;;;;;;;;;;
+88;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+88;0,1;4,1;4,2;Ps;4;2,6;2,6;;piasek œredni, jasno¿ó³ty;w/nw;szg;IC;0,4;
+88;9;1,5;10,5;G//Gpiz//Ps;17;;;;glina, szara przewarstwiona glin¹ pylast¹ zwiêz³¹ i piaskiem œrednim;w/nw;tpl;XIID;;0,15
+88;5,5;2;7,5;Gp//Gpiz;17;;;;glina piaszczysta, szara przewarstwiona glin¹ pylast¹ zwiêz³¹;w;tpl;XIID;;0,15
+88;4,2;0,3;4,5;Gpi;17;;;;glina pylasta, br¹zowa;w;tpl;XIID;;0,15
+88;10,5;1,5;12;GpzH;17;;;;glina piaszczysta zwiêz³a próchniczna, ciemnoszara;mw;tpl;XIIC;;0,05
+88;4,5;1;5,5;Ppi;18;4,5;;;piasek pylasty, jasnobr¹zowy;nw;szg;XIC;0,5;
+88;7,5;1,5;9;Ps//Gp//Gz;18;7,5;;;piasek œredni, szary przewarstwiony glin¹ piaszczyst¹ i glin¹ zwiêz³¹;w/nw;szg;XIC;0,5;
+88;12;;12;;;;;;;;;;;
+89;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+89;0,1;3;3,1;Ps;4;2;2;;piasek œredni, jasno¿ó³ty;w/nw;ln;ID;0,3;
+89;3,1;0,9;4;Gpi;5;4,5;;;glina pylasta, br¹zowa;w;pl;IIE;;0,35
+89;4;0,5;4,5;G;5;;;;glina, br¹zowa;w;mpl;IIF;;0,6
+89;4,5;1,6;6,1;Ppi;4;;;;piasek pylasty, ¿ó³ty;nw;ln;ID;0,3;
+89;6,1;0,9;7;Gpi;5;;;;glina pylasta, szara;w;mpl;IIF;;0,6
+89;7,5;4,5;12;G;17;;;;glina, ciemnoszara;w;tpl;XIID;;0,15
+89;7;0,5;7,5;Gpi;17;;;;glina pylasta, szara;w;tpl;XIID;;0,15
+89;12;;12;;;;;;;;;;;
+90;0;0,3;0,3;T;3;;;;torf, brunatny;w;mpl;IV;;0,69
+90;0,3;0,7;1;Ps;4;1;1;;piasek œredni, jasnoszary;w/nw;ln;ID;0,31;
+90;1,8;0,25;2,05;Ps+H;4;;;;piasek œredni, br¹zowy z domieszk¹ humusu;nw;ln;ID;0,26;
+90;2,05;0,4;2,45;Pi+H;5;;;;py³, szary z domieszk¹ humusu;w/m;mpl;IIF;;0,51
+90;2,45;0,5;2,95;Ps+H;4;2,45;;;piasek œredni, br¹zowy z domieszk¹ humusu;nw;ln;ID;0,29;
+90;2,95;1,25;4,2;Gpi;5;;;;glina pylasta, szara;w;pl;IIE;;0,44
+90;6,75;0,45;7,2;Ps//Gp;4;;;;piasek œredni, jasnoszary przewarstwiony glin¹ piaszczyst¹;nw;ln;ID;0,29;
+90;6,45;0,3;6,75;Ps//Gp;4;6,45;;;piasek œredni, jasnoszary przewarstwiony glin¹ piaszczyst¹;nw;szg;IC;0,44;
+90;7,2;0,85;8,05;Ps//Gp;4;;;;piasek œredni, jasnoszary przewarstwiony glin¹ piaszczyst¹;nw;szg;IB;0,51;
+90;1;0,8;1,8;Ps+H;4;;;;piasek œredni, br¹zowy z domieszk¹ humusu;nw;szg;IB;0,51;
+90;4,2;1,75;5,95;Pi+H;5;;;;py³, szary z domieszk¹ humusu;mw;tpl;IIC;;0,24
+90;5,95;0,5;6,45;Pi+H;5;;;;py³, szary z domieszk¹ humusu;w;pl;IID;;0,34
+90;9,75;1,15;10,9;Pg/Gp;17;;;;piasek gliniasty, szary na pograniczu gliny piaszczystej;mw;tpl;XIIC;;0,11
+90;8,05;1,7;9,75;Pg/Ps+Pi;17;;;;piasek gliniasty, szaro-br¹zowy na granicy piasku œredniego z domieszk¹ py³u;mw;pzw;XIIA;;0
+90;10,9;1,1;12;Pip//Ppi;17;;;;py³ piaszczysty, jasnoszary przewarstwiony piaskiem pylastym;w;tpl;XIIA;;0
+90;12;;12;;;;;;;;;;;
+91;2;0,5;2,5;G+¯;17;;;;glina, jasnobr¹zowa z domieszk¹ ¿wiru;w;pl;XIIF;;0,35
+91;0;0,5;0,5;nB(Ps);1;;;;nasyp budowlany (piasek œredni), szary;w;;;;
+91;0,7;0,9;1,6;G/Gp+¯;17;6;1,2;1,2;glina, jasnoszara na pograniczu gliny piaszczystej z domieszk¹ ¿wiru;w;tpl;XIID;;0,15
+91;1,6;0,4;2;G+¯;17;;;;glina, jasnobr¹zowa z domieszk¹ ¿wiru;w;tpl/pl;XIIE;;0,25
+91;2,5;3,5;6;G+¯;17;;;;glina, jasnobr¹zowa z domieszk¹ ¿wiru, od 4,0 m ppt barwy szarej;w;tpl;XIID;;0,15
+91;0,5;0,2;0,7;Pg//Ps(g);17;;;;piasek gliniasty, jasnobr¹zowy przewarstwiony piaskiem œrednim zaglinionym;w;tpl;XIID;;0,2
+91;6;6;12;Pd;18;;;;piasek drobny, szary;nw;szg;XIC;0,5;
+91;12;;12;;;;;;;;;;;
+92;1,85;1,15;3;Gp+¯;17;;;;glina piaszczysta, jasnobr¹zowa z domieszk¹ ¿wiru;w;pl;XIIF;;0,39
+92;3;0,7;3,7;Gp+¯;17;;;;glina piaszczysta, jasnobr¹zowa z domieszk¹ ¿wiru;w;pl;XIIF;;0,49
+92;0;0,5;0,5;nB(Ps);1;;;;nasyp budowlany (piasek œredni), szary;w;;;;
+92;6;1,9;7,9;G+¯;17;;;;glina, ciemnobr¹zowa z domieszk¹ ¿wiru;w;tpl;XIIC;;0,1
+92;1,05;0,25;1,3;Gp+¯;17;;;;glina piaszczysta, jasnobr¹zowa z domieszk¹ ¿wiru;mw;tpl;XIIC;;0,09
+92;3,7;0,8;4,5;Gp+¯;17;;;;glina piaszczysta, jasnobr¹zowa z domieszk¹ ¿wiru;w;pl;XIIE;;0,29
+92;4,5;1,5;6;Gp+¯;17;;;;glina piaszczysta, jasnobr¹zowa z domieszk¹ ¿wiru;mw;tpl;XIID;;0,19
+92;7,9;0,9;8,8;Gp+¯;17;;;;glina piaszczysta, ciemnoszara z domieszk¹ ¿wiru;w;tpl;XIIB;;0,01
+92;8,8;1,85;10,65;Gp+¯;17;;;;glina piaszczysta, ciemnoszara z domieszk¹ ¿wiru;w;tpl;XIIC;;0,08
+92;13,5;1,5;15;Gpi+H;17;;;;glina pylasta, szara z domieszk¹ humusu;w;tpl;XIID;;0,2
+92;11,9;1,6;13,5;Pi;17;;;;py³, szary;w;tpl;XIID;;0,2
+92;1,3;0,55;1,85;Ps;18;;;;piasek œredni, jasnobr¹zowy;w;szg;XID;0,45;
+92;10,65;1,25;11,9;Ps;18;10,65;;;piasek œredni, br¹zowy;nw;zg;XIB;0,78;
+92;0,5;0,55;1,05;Ps//Pd;18;;;;piasek œredni, jasnoszary przewarstwiona piaskiem drobnym;w;szg;XID;0,42;
+92;15;;15;;;;;;;;;;;
+93;6,1;0,2;6,3;Gp+¯;17;;;;glina piaszczysta, szara z domieszk¹ ¿wiru;w;pl;XIIF;;0,4
+93;6,3;1,1;7,4;Gp+¯;17;;;;glina piaszczysta, szara z domieszk¹ ¿wirów;w;pl;XIIF;;0,35
+93;7,4;0,7;8,1;Gp/Pg+¯;17;;;;glina piaszczysta, szara na pograniczu piasku gliniastego z domieszk¹ ¿wirów;w;mpl;XIIG;;0,6
+93;0;0,2;0,2;nB(Ps);1;;;;nasyp budowlany (piasek œredni);mw;;;;
+93;8,1;3,9;12;Gp+¯;17;;;;glina piaszczysta, szara z domieszk¹ ¿wirów;w;tpl;XIID;;0,15
+93;5,2;0,9;6,1;Gpiz;17;;;;glina pylasta zwiêz³a, szara;w;tpl;XIID;;0,22
+93;0,2;5;5,2;Ps;18;3,7;3,7;;piasek œredni, jasnobr¹zowy, 3,6-3,7 m ppt warstwa otoczaków;w/nw;szg;XID;0,4;
+93;12;;12;;;;;;;;;;;
+94;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+94;5;0,3;5,3;Gpi;20;;;;glina pylasta, ¿ó³ta;w;mpl;IXG;;0,6
+94;5,3;1;6,3;Gpi;20;;;;glina pylasta, ¿ó³ta;w;pl;IXF;;0,35
+94;6,3;0,3;6,6;Gpi;20;;;;glina pylasta, ¿ó³ta;w;mpl;IXG;;0,6
+94;7,5;0,8;8,3;Pi;20;;;;py³, br¹zowo-szary;w;pl;IXF;;0,4
+94;0,1;4,9;5;Ps;9;3,9;3,9;;piasek œredni, jasnoszary;w;szg;VA;0,4;
+94;11,9;0,1;12;Gp+¯;17;;;;glina piaszczysta + ¿wir, szara;w;tpl;XIIC;;0,1
+94;8,3;3,6;11,9;Ps;18;8,3;;;piasek œredni, ciemno¿ó³ty;nw;zg;XIB;0,7;
+94;6,6;0,9;7,5;Gpi;20;;;;glina pylasta, ¿ó³ta;w;tpl;IXD;;0,2
+94;12;;12;;;;;;;;;;;
+95;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+95;6,85;1,65;8,5;Gp+¯;17;;;;glina piaszczysta + ¿wir, jasnoszaro-br¹zowa;w;pl;XIIE;;0,3
+95;8,5;0,7;9,2;Gp+¯;17;;;;glina piaszczysta + ¿wir, jasnoszaro-br¹zowa;w;tpl;XIID;;0,2
+95;11,1;1,55;12,65;Gp+¯;17;;;;glina piaszczysta + ¿wir, szara;w;tpl;XIIB;;0,04
+95;9,2;1,9;11,1;Gpi;17;;;;glina pylasta, jasnoszaro-br¹zowa;w;tpl;XIIC;;0,13
+95;0,6;1,1;1,7;Ps;18;2,9;2,9;;piasek œredni, jasno¿ó³ty;w;szg;XIC;0,6;
+95;1,7;0,9;2,6;Ps;18;;;;piasek œredni, jasno¿ó³ty;w;szg;XIC;0,51;
+95;2,6;0,55;3,15;Ps;18;;;;piasek œredni, jasno¿ó³ty;w/nw;szg;XIC;0,6;
+95;3,15;1,35;4,5;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;zg;XIB;0,68;
+95;4,5;0,75;5,25;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;szg;XIC;0,63;
+95;5,25;1,6;6,85;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;zg;XIB;0,73;
+95;12,65;0,45;13,1;Ps;18;12,65;;;piasek œredni, jasno¿ó³ty;nw;bzg;XIA;0,93;
+95;13,1;2,9;16;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;zg;XIB;0,8;
+95;0,1;0,5;0,6;Ps//Pg;18;;;;piasek œredni, jasnobr¹zowy przewarstwiony piaskiem gliniastym;w;szg;XID;0,39;
+95;16;;16;;;;;;;;;;;
+96;0;0,3;0,3;Gb;3;;;;gleba (py³ + humus), br¹zowa;w;;;;
+96;3,8;1;4,8;Gp+¯;17;;;;glina piaszczysta + ¿wir, jasnobr¹zowa;w;pl;XIIF;;0,4
+96;11,6;0,1;11,7;Gp+¯;17;;;;glina piaszczysta + ¿wir, jasnobr¹zowa;w;pl;XIIF;;0,35
+96;1;1,3;2,3;Gp+¯;17;;;;glina piaszczysta + ¿wir, szaro-jasnobr¹zowa;w;tpl;XIIC;;0,1
+96;4,8;0,3;5,1;Gp+¯;17;;;;glina piaszczysta + ¿wir, jasnobr¹zowa;w;tpl;XIID;;0,15
+96;11,7;0,3;12;Gpiz;17;;;;glina pylasta zwiêz³a, jasnoszara;mw;tpl;XIIC;;0,09
+96;0,3;0,7;1;Pg//Ps;17;;;;piasek gliniasty, szaro-br¹zowy przewarstwiony piaskiem œrednim;w;tpl;XIIC;;0,1
+96;2,3;0,5;2,8;Pr+¯;18;2,3;2,3;;Piasek gruby + ¿wir, ciemno¿ó³ty;nw;szg;XIC;0,5;
+96;2,8;1;3,8;Ps;18;;;;piasek œredni, jasnobr¹zowy;nw;szg;XIC;0,5;
+96;5,1;6,5;11,6;Ps;18;5,1;;;piasek œredni, ¿ó³ty;nw;szg;XIC;0,5;
+96;12;;12;;;;;;;;;;;
+97;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+97;10,1;1,7;11,8;Pg+¯;17;;;;piasek gliniasty, szaro-br¹zowy z domieszk¹ ¿wiru;w;mpl;XIIG;;0,53
+97;1,3;0,4;1,7;G;17;;;;glina, szaro-¿ó³ta;w;tpl;XIIC;;0,1
+97;11,8;3,2;15;Gp+¯;17;;;;glina piaszczysta + ¿wir, szara;mw;tpl;XIID;;0,15
+97;9,8;0,3;10,1;Po;18;;;;pospó³ka, ciemno¿ó³ta;nw;szg;XIC;0,5;
+97;0,1;1,2;1,3;Ps;18;;;;piasek œredni, jasno¿ó³ty;w;szg;XID;0,4;
+97;1,7;3,3;5;Ps;18;2,3;2,3;;piasek œredni, jasnobr¹zowy;w/nw;szg;XIC;0,5;
+97;6,5;3,3;9,8;Ps;18;;;;piasek œredni, jasnobr¹zowy;nw;szg;XIC;0,5;
+97;5;1,5;6,5;Ps/Pd;18;;;;piasek œredni, jasnobr¹zowy na pograniczu piasku drobnego;nw;szg;XIC;0,5;
+97;15;;15;;;;;;;;;;;
+98;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+98;3,1;1,7;4,8;Pg/Gp;17;;;;piasek gliniasty, szary na pograniczu gliny piaszczystej;w;mpl;XIIG;;0,6
+98;1;1;2;Gp;17;;;;glina piaszczysta, szara;w;tpl;XIIC;;0,1
+98;2;1,1;3,1;Gp;17;;;;glina piaszczysta, szara;w;tpl/pl;XIIE;;0,25
+98;4,8;2,7;7,5;Gp+¯;17;7,5;7,3;;glina piaszczysta + ¿wir, szara;w;tpl;XIID;;0,15
+98;0,1;0,7;0,8;Pi;17;;;;py³, szaro-br¹zowy;w;tpl;XIIC;;0,1
+98;0,8;0,2;1;Ps;18;;;;piasek œredni, br¹zowy;w;szg;XID;0,4;
+98;7,5;4,5;12;Ps;18;;;;piasek œredni, szary;nw;zg;XIB;0,7;
+98;12;;12;;;;;;;;;;;
+99;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+99;3;1,1;4,1;Gp//Ps;8;;;;glina piaszczysta, szara przewarstwiona piaskiem œrednim;w;pl/mpl;VIF;;0,5
+99;6,2;1,1;7,3;G;8;;;;glina, br¹zowa;w;pl;VIE;;0,4
+99;7,3;0,3;7,6;Gp;8;;;;glina piaszczysta, szara;w;mpl;VIF;;0,6
+99;10;0,4;10,4;GpH;8;;;;Glina piaszczysta próchniczna, ciemnoszara;w;pl;VIE;;0,36
+99;11,3;1,9;13,2;Pip//Ppi+H;8;;;;py³ piaszczysty, szary przewarstwiony piaskiem pylastym z domieszk¹ humusu;w;mpl;VIF;;0,6
+99;9;1;10;G+H;8;;;;glina, szara z domieszk¹ humusu;w;tpl;VIC;;0,2
+99;7,6;1,4;9;Gp;8;;;;glina piaszczysta, szaro-br¹zowa;w;tpl;VIC;;0,15
+99;10,4;0,9;11,3;Gp+H;8;;;;glina piaszczysta, szara z domieszk¹ humusu;w;tpl;VIB;;0,1
+99;1,4;0,6;2;Gpi;8;;;;glina pylasta, br¹zowa;w;tpl;VIB;;0,1
+99;2,5;0,5;3;Gpi;8;;;;glina pylasta, szaro-br¹zowa;w;tpl;VIB;;0,1
+99;0,1;0,5;0,6;Pi;8;;;;py³, szary;w;tpl;VIB;;0,1
+99;0,6;0,8;1,4;Ps;9;;;;piasek œredni, jasnoszary;w;szg;VA;0,4;
+99;2;0,5;2,5;Ps;9;;;;piasek œredni, jasnobr¹zowy;w;szg;VA;0,4;
+99;4,1;2,1;6,2;Ps;9;4,4;4,4;;piasek œredni, jasno¿ó³ty;w/nw;szg;VA;0,4;
+99;13,2;1,8;15;Pg//Gpiz//Ps;17;;;;piasek gliniasty, szaro-br¹zowy przewarstwiony glin¹ pylast¹ zwiêz³¹ i piaskiem œrednim;w;tpl;XIID;;0,15
+99;15;1,5;16,5;Ipi;22;;;;i³ pylasty, szary;mw;pzw;XVIB;;0,05
+99;16,5;;16,5;;;;;;;;;;;
+100;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+100;9;1;10;Pi;17;;;;py³, jasnobr¹zowy;w/m;mpl;XIIG;;0,6
+100;1,4;1,7;3,1;Gpiz+¯;17;;;;glina pylasta zwiêz³a, br¹zowo-szara z domieszk¹ ¿wiru;w;tpl;XIIC;;0,1
+100;0,7;0,7;1,4;Pg//Ps;17;;;;piasek gliniasty, szaro-br¹zowy przewarstwiony piaskiem œrednim;w;tpl;XIIC;;0,1
+100;0,1;0,6;0,7;Pi;17;;;;py³, szaro-br¹zowy;w;tpl;XIIC;;0,1
+100;10;3,5;13,5;Pi;17;;;;py³, jasnobr¹zowy;w;tpl;XIID;;0,2
+100;3,1;5,9;9;Ps;18;6,2;6,2;;piasek œredni, jasnobr¹zowy;w/nw;szg;XIC;0,5;
+100;13,5;;13,5;;;;;;;;;;;
+101;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+101;4,9;3,1;8;Pip;17;;;;py³ piaszczysty, br¹zowy;m;mpl;XIIG;;0,6
+101;8;2,3;10,3;Pi//Ps;17;;;;py³, szaro-br¹zowy przewarstwiony piaskiem œrednim;m/nw;mpl;XIIG;;0,6
+101;10,7;1,6;12,3;Pg/Ppi;17;;;;piasek gliniasty, szary na pograniczu piasku pylastego;w;pl;XIIF;;0,37
+101;0,1;0,6;0,7;Ps;18;;;;piasek œredni, br¹zowy (zagliniony);w;szg;XID;0,4;
+101;0,7;4,2;4,9;Ps;18;4,5;4,5;;piasek œredni, jasno¿ó³ty;w/nw;szg;XIC;0,5;
+101;12,3;1,2;13,5;Ps;18;12,3;;;piasek œredni, br¹zowy (zapylony);nw;szg;XIC;0,5;
+101;10,3;0,4;10,7;Ps//Pg;18;;;;piasek œredni, br¹zowo-szary przewarstwiony piaskiem gliniastym;nw;szg;XIC;0,5;
+101;13,5;;13,5;;;;;;;;;;;
+102;0;0,1;0,1;Gb;3;;;;gleba, szara;w;;;;
+102;7;1,6;8,6;G/Gp;17;8,6;7,6;;glina, br¹zowo-szara na pograniczu gliny piaszczystej;mw;tpl;XIID;;0,15
+102;2,7;1,6;4,3;Pg;17;;;;piasek gliniasty, jasnobr¹zowy;mw;tpl;XIIC;;0,1
+102;4,3;2,7;7;Pg;17;;;;piasek gliniasty, ¿ó³to-szary;w;pl;XIIE;;0,3
+102;0,7;0,5;1,2;Pg//Ps;17;;;;piasek gliniasty, br¹zowy przewarstwiony piaskiem œrednim;w;tpl;XIIC;;0,1
+102;0,1;0,6;0,7;Pi;17;;;;py³, szaro-br¹zowy;w;tpl;XIIC;;0,1
+102;1,2;1,5;2,7;Ps;18;;;;piasek œredni, jasnobr¹zowy;w;szg;XIC;0,5;
+102;8,6;3,4;12;Ps;18;;;;piasek œredni, br¹zowy;nw;szg;XIC;0,5;
+102;12;;12;;;;;;;;;;;
+103;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+103;6;0,5;6,5;Pi;17;;;;py³, szary;m;mpl;XIIG;;0,6
+103;7,5;0,6;8,1;G+¯;17;;;;glina + ¿wir, szara;w;pl/mpl;XIIG;;0,5
+103;8,1;4,1;12,2;Gp+¯;17;;;;glina piaszczysta + ¿wir, szara;w;tpl;XIIC;;0,1
+103;2,2;0,9;3,1;Gpi;17;;;;glina pylasta, szara;w;tpl;XIID;;0,17
+103;6,5;1;7,5;Gpi;17;;;;glina pylasta, szara;w;tpl;XIID;;0,18
+103;1;0,5;1,5;Pg//Ps;17;;;;piasek gliniasty, br¹zowy przewarstwiony piaskiem œrednim;w;pl;XIIE;;0,3
+103;0,1;0,9;1;Pi;17;;;;py³, szary;w;tpl;XIIC;;0,1
+103;3,1;2,9;6;Pip//Ppi;17;3,1;3,1;;py³ piaszczysty, ¿ó³ty przewarstwiony piaskiem pylastym;w;pl;XIIE;;0,33
+103;1,5;0,7;2,2;Ps;18;;;;piasek œredni, jasnobr¹zowy;w;szg;XIC;0,5;
+103;12,2;2,8;15;Ps;18;;;;piasek œredni, jasnobr¹zowy;nw;szg;XIC;0,5;
+103;15;;15;;;;;;;;;;;
+104;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+104;3,3;1,3;4,6;Pi;17;;;;py³, szary;m;mpl;XIIG;;0,6
+104;7;2,1;9,1;G+¯;17;;;;glina + ¿wir, szara;w;tpl;XIIC;;0,1
+104;4,6;2,4;7;Gp+¯;17;9,1;7,4;;glina piaszczysta + ¿wir, szara;w;tpl/pl;XIIE;;0,25
+104;0,5;2,1;2,6;Pg;17;;;;piasek gliniasty, br¹zowy;w;tpl;XIIC;;0,1
+104;0,1;0,4;0,5;Pi;17;;;;py³, jasnoszaro-jasnobr¹zowy;w;tpl;XIIC;;0,1
+104;2,6;0,3;2,9;Pi;17;;;;py³, szary;w;tpl/pl;XIIE;;0,25
+104;2,9;0,4;3,3;Ps;18;2,9;2,9;;piasek œredni, br¹zowy;nw;szg;XIC;0,5;
+104;9,1;2,9;12;Ps;18;;;;piasek œredni, br¹zowy;nw;szg;XIC;0,5;
+104;12;;12;;;;;;;;;;;
+105;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+105;3,5;1,1;4,6;Gpi;17;;;;glina pylasta, jasnobr¹zowa;w;pl;XIIF;;0,4
+105;4,6;2,7;7,3;Pi;17;7,3;4,6;;py³, jasnobr¹zowy;w;mpl;XIIG;;0,6
+105;0,1;0,6;0,7;Pg;17;;;;piasek gliniasty, jasnobr¹zowy;w;tpl;XIIC;;0,1
+105;2,5;1;3,5;Pi;17;;;;py³, jasnoszaro-jasnobr¹zowy;w;tpl/pl;XIIE;;0,25
+105;1,4;1,1;2,5;Pip;17;;;;py³ piaszczysty, jasnobr¹zowy;w;tpl;XIIC;;0,1
+105;0,7;0,7;1,4;Ps;18;;;;piasek œredni, jasno¿ó³ty;w;szg;XIC;0,5;
+105;7,3;0,6;7,9;Ipi//Ppi;22;;;;i³ pylasty, br¹zowy przewarstwiony piaskiem pylastym;w;tpl;XVIB;;0,1
+105;7,9;4,1;12;Ipi//Ppi;22;;;;i³ pylasty przewarstwiony piaskiem pylastym, szary;mw;tpl;XVIB;;0,05
+105;12;;12;;;;;;;;;;;
+106;0;0,3;0,3;Gb;3;;;;gleba, czarna;mw;;;;
+106;0,3;0,2;0,5;Pd;9;;;;piasek drobny, jasnobr¹zowy;mw;ln;VB;0,2;
+106;2,7;2,8;5,5;Pip;17;;;;py³ piaszczysty, jasnoszaro-br¹zowy;m;mpl;XIIG;;0,6
+106;7;1,15;8,15;Ps;18;;;;piasek œredni, szaro-br¹zowy;nw;ln;XIE;0,26;
+106;8,8;1,45;10,25;Gpi/Gpiz;17;;;;glina pylasta, jasnoszara na pograniczu gliny pylastej zwiêz³ej;mw;tpl;XIID;;0,18
+106;8,15;0,65;8,8;Pi/Gpi;17;;;;py³, jasnoszary na pograniczu gliny pylastej;mw;tpl;XIIC;;0,08
+106;0,9;1,4;2,3;Pip;17;2,3;2,1;;py³ piaszczysty, szaro-br¹zowy;w/mw;tpl;XIIC;;0,1
+106;0,5;0,4;0,9;Pip+K;17;;;;py³ piaszczysty, jasnobr¹zowy z domieszk¹ kamieni;mw;tpl;XIIC;;0,1
+106;2,3;0,4;2,7;Ppi;18;;;;piasek pylasty, jasnoszaro-br¹zowy;nw;szg;XID;0,36;
+106;5,5;0,8;6,3;Ppi/Pd;18;;;;piasek pylasty, jasnoszaro-br¹zowy na pograniczu piasku drobnego;nw;szg;XIC;0,52;
+106;6,3;0,7;7;Ps;18;;;;piasek œredni, szaro-br¹zowy;nw;szg;XID;0,4;
+106;10,25;0,4;10,65;Ps;18;10,25;;;piasek œredni, szary;nw;szg;XID;0,46;
+106;10,65;1,1;11,75;Pi/Gpi;22;;;;py³, jasnoszary na pograniczu gliny pylastej;mw;tpl;XVIB;;0,11
+106;11,75;0,55;12,3;Pi/Gpi;22;;;;py³, jasnoszary na pograniczu gliny pylastej;mw;tpl;XVIC;;0,21
+106;12,3;0,5;12,8;Pi/Gpi;22;;;;py³, jasnoszary na pograniczu gliny pylastej;mw;tpl;XVIB;;0,11
+106;12,8;0,2;13;Pi/Gpi;22;;;;py³, jasnoszary na pograniczu gliny pylastej;mw;pzw;XVIA;;0
+106;13;;13;;;;;;;;;;;
+107;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+107;0,1;0,2;0,3;PH;3;;;;piasek próchniczny, brunatny;w;;;;
+107;9,7;0,5;10,2;Gp/Pg;17;;;;glina piaszczysta, jasnobr¹zowa na pograniczu piasku gliniastego;w;pl;XIIF;;0,35
+107;4,6;0,7;5,3;G//Gp;17;;;;glina, jasnobr¹zowa przewarstwiona glin¹ piaszczyst¹;w;tpl;XIID;;0,2
+107;10,2;1,8;12;Gp;17;;;;glina piaszczysta, jasnobr¹zowa;w;tpl;XIID;;0,2
+107;4;0,6;4,6;Pg//Ps;17;;;;piasek gliniasty przewarstwiony piaskiem œrednim;w;tpl/pl;XIIE;;0,25
+107;0,3;1;1,3;Ps;18;;;;piasek œredni, jasnobr¹zowy;w;szg;XID;0,4;
+107;2,2;1,8;4;Ps;18;;;;piasek œredni, br¹zowy;w;szg;XID;0,4;
+107;5,3;4,4;9,7;Ps;18;;;;piasek œredni, jasnobr¹zowy;nw;szg;XID;0,4;
+107;1,3;0,9;2,2;Ps//Pg;18;3;3;;piasek œredni, jasnobr¹zowy przewarstwiony piaskiem gliniastym;w;szg;XID;0,4;
+107;12;;12;;;;;;;;;;;
+108;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+108;0,1;0,2;0,3;PH;3;;;;piasek próchniczny, brunatny;w;;;;
+108;0,3;0,45;0,75;Ps;18;;;;piasek œredni, br¹zowy;w;ln;XIE;0,18;
+108;2,6;0,7;3,3;Ps;18;;;;piasek œredni, jasnobr¹zowy;nw;ln;XIE;0,31;
+108;4,4;1,6;6;Pi;17;;;;py³, jasnobr¹zowy;w;pl;XIIF;;0,38
+108;6,65;0,5;7,15;Pi;17;;;;py³, jasnobr¹zowy;w;pl;XIIF;;0,35
+108;7,7;1,55;9,25;Pi;17;;;;py³, jasnobr¹zowy;w;pl;XIIF;;0,38
+108;9,25;0,55;9,8;Gpi;17;;;;glina pylasta, jasnoszaro-jasnobr¹zowa;w;pl;XIIE;;0,3
+108;9,8;0,7;10,5;Gpi;17;;;;glina pylasta, jasnoszaro-jasnobr¹zowa;mw;tpl;XIID;;0,21
+108;3,3;1,1;4,4;Pg;17;;;;piasek gliniasty, jasnoszaro-jasnnobr¹zowy;mw;tpl;XIIC;;0,14
+108;10,5;0,8;11,3;Pg;17;;;;piasek gliniasty, szary;mw;tpl;XIIB;;0,02
+108;12,2;0,3;12,5;Pg;17;;;;piasek gliniasty, szary;mw;tpl;XIIB;;0,01
+108;6;0,65;6,65;Pi;17;;;;py³, jasnobr¹zowy;w;pl;XIIE;;0,26
+108;7,15;0,55;7,7;Pi;17;;;;py³, jasnobr¹zowy;w;pl;XIIE;;0,26
+108;0,75;0,95;1,7;Ps;18;;;;piasek œredni, br¹zowy;w;szg;XIC;0,5;
+108;1,7;0,9;2,6;Ps;18;1,9;1,9;;piasek œredni, jasnobr¹zowy;w/nw;zg;XIB;0,66;
+108;11,3;0,9;12,2;Ps;18;11,3;;;piasek œredni, szary;nw;zg;XIB;0,71;
+108;12,5;;12,5;;;;;;;;;;;
+109;0;0,1;0,1;Gb;3;;;;gleba, brunatna;w;;;;
+109;3,5;1,1;4,6;G;17;;;;glina, jasnoszaro-jasnobr¹zowa;w;tpl;XIIF;;0,35
+109;4,6;0,4;5;G;17;;;;glina, jasnobr¹zowa;w;mpl;XIIG;;0,6
+109;2;1,5;3,5;G;17;;;;glina, jasnoszaro-jasnobr¹zowa;w;tpl;XIID;;0,15
+109;5;2,2;7,2;G+¯;17;;;;glina + ¿wir, jasnobr¹zowa;w;tpl;XIID;;0,15
+109;1;0,5;1,5;Pip//Pd;17;;;;py³ piaszczysty, jasnoszaro-¿ó³ty, przewarstwiony piaskiem drobnym;w;tpl;XIIC;;0,1
+109;0,1;0,9;1;Pd;18;;;;piasek drobny, jasnoszary;w;szg;XID;0,4;
+109;1,5;0,5;2;Ps+Pi;18;1,8;1,8;;piasek œredni, jasnobr¹zowy z domieszk¹ py³u;w/nw;szg;XID;0,4;
+109;8;3;11;Ipi;22;;;;i³ pylasty, szary;mw;tpl;XVIB;;0,05
+109;7,2;0,8;8;Ipi//Pd;22;;;;i³ pylasty, szary przewarstwiony piaskiem drobnym;mw;tpl;XVIB;;0,1
+109;11;1;12;Ppi;23;;;;piasek pylasty, szary;nw;zg;XVA;0,7;
+109;12;;12;;;;;;;;;;;
+110;0;0,1;0,1;Gb;3;;;;gleba, brunatna;w;;;;
+110;2,2;0,9;3,1;G;17;;;;glina, jasnoszaro-jasnobr¹zowa;w;pl/mpl;XIIG;;0,5
+110;1,3;0,9;2,2;G;17;;;;glina, jasnoszaro-jasnobr¹zowa;w;tpl;XIID;;0,2
+110;3,1;1,9;5;G+¯;17;;;;glina + ¿wir, jasnoszaro-jasnobr¹zowa;w;tpl;XIID;;0,15
+110;0,1;1,2;1,3;Ps;18;;;;piasek œredni, jasnoszary;w;szg;XID;0,4;
+110;5;5,5;10,5;Ipi//Ppi;22;5;5;;i³ pylasty, szary przewarstwiony piaskiem pylastym;mw;tpl;XVIB;;0,05
+110;10,5;1,5;12;Ppi//Ipi;23;;;7;piasek pylasty, szary przewarstwiony i³em pylastym;nw;zg;XVA;0,7;
+110;12;;12;;;;;;;;;;;
+111;0;0,2;0,2;Gb;3;;;;gleba, brunatna;w;;;;
+111;2;1,1;3,1;G+¯;17;;;;glina, jasnobr¹zowa z domieszk¹ ¿wiru;w;mpl;XIIG;;0,6
+111;3,1;0,5;3,6;G+¯;17;;;;glina, jasnobr¹zowa z domieszk¹ ¿wiru;w;pl;XIIF;;0,35
+111;3,6;2;5,6;G+¯;17;;;;glina, jasnobr¹zowa z domieszk¹ ¿wiru;w;tpl;XIID;;0,2
+111;1;0,4;1,4;Gp;17;;;;glina piaszczysta, jasnoszaro-jasnobr¹zowa;w;tpl;XIIC;;0,1
+111;0,2;0,8;1;Ppi;18;;;;piasek pylasty, jasnoszary;w;szg;XID;0,4;
+111;1,4;0,6;2;Ps;18;;;;piasek œredni, jasnobr¹zowy;w/m;szg;XID;0,4;
+111;8,5;1,9;10,4;Ipi;22;;;;i³ pylasty, szary;mw;tpl;XVIB;;0,05
+111;5,6;2,9;8,5;Ipi//Ppi;22;;;5,6;i³ pylasty, szary przewarstwiony piaskiem pylastym;w/m;tpl;XVIB;;0,1
+111;11,2;1,3;12,5;Ipi//Ppi;22;;;;i³ pylasty, szary przewarstwiony piaskiem pylastym;mw/nw;tpl;XVIB;;0,05
+111;12,5;2,5;15;Ipi//Ppi;22;;;;i³ pylasty, szary przewarstwiony piaskiem pylastym;mw/nw;tpl;XVIB;;0,05
+111;10,4;0,8;11,2;Ppi;23;10,4;4,2;;piasek pylasty, szary;nw;zg;XVA;0,7;
+111;15;;15;;;;;;;;;;;
+112;0;0,1;0,1;Gb;3;;;;gleba, br¹zowa;w;;;;
+112;0,1;0,9;1;Ps;18;;;;piasek œredni, jasnobr¹zowy;w;szg;XID;0,4;
+112;2,1;0,9;3;Ps;18;;;;piasek œredni, jasnobr¹zowy;nw;szg;XIC;0,5;
+112;1;0,9;1,9;Ps//Pg;18;;;;piasek œredni, jasnoszaro-jasnobr¹zowy przewarstwiony piaskiem gliniastym;w;szg;XID;0,4;
+112;1,9;0,2;2,1;Ps//Pg;18;1,9;1,9;;piasek œredni, jasnobr¹zowy przewarstwiony piaskiem gliniastym;nw;szg;XID;0,4;
+112;3;3,5;6,5;Ipi;22;;;;i³ pylasty, br¹zowo-szary;mw;tpl;XVIC;;0,15
+112;6,5;2,5;9;Ipi//Ppi;22;;;;i³ pylasty przewarstwiony piaskiem pylastym, szary;mw;tpl;XVIB;;0,05
+112;9;6;15;Ipi//Ppi//Gpi;22;;;;i³ pylasty, szary przewarstwiony piaskiem pylastym i glin¹ pylast¹;mw;tpl;XVIB;;0,05
+112;15;;15;;;;;;;;;;;
+113;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+113;4;1,3;5,3;Pr+¯//Po;4;;;;Piasek gruby + ¿wir, przewarstwiony pospó³k¹, jasnoszary;nw;szg;IB;0,5;
+113;1,3;2,7;4;Ps;4;;;;piasek œredni, jasnoszary;nw;szg;IC;0,4;
+113;0,1;1,2;1,3;Ps//Pg;4;0,9;0,9;;piasek œredni przewarstwiony piaskiem gliniastym, jasnobr¹zowo-jasnoszary;w/nw;szg;IC;0,4;
+113;5,9;2,1;8;Ipi//Ppi;22;;;;i³ pylasty, szary przewarstwiony piaskiem pylastym;mw;tpl;XVIB;;0,1
+113;8;7;15;Ipi//Ppi;22;;;;i³ pylasty, szary przewarstwiony piaskiem pylastym;mw;tpl;XVIB;;0,05
+113;5,3;0,6;5,9;Ppi//Ipi;23;;;;piasek pylasty, szary przewarstwiony i³em pylastym;nw;szg;XVB;0,5;
+113;15;;15;;;;;;;;;;;
+114;0;0,2;0,2;Gb;3;;;;gleba, brunatna;w;;;;
+114;0,2;1,1;1,3;Nmg;3;;;;namu³ gliniasty, ciemnoszaro-niebieski;w/m;pl/mpl;IV;;0,5
+114;1,3;0,7;2;Nm+T+Ps;3;1,3;1;;namu³, brunatny z domieszk¹ torfu i piasku œredniego;m;mpl;IV;;0,6
+114;2;1,2;3,2;Pip+H;5;;;;py³ piaszczysty, ciemnoszary z domieszk¹ humusu;m;mpl;IIF;;0,55
+114;3,2;0,8;4;Ps+Nm;4;;;;piasek œredni, ciemnoszary z domieszk¹ namu³u;nw;ln;ID;0,3;
+114;4;0,7;4,7;Nmg;3;;;;namu³ gliniasty, szaro-zielony;m;mpl;IV;;0,55
+114;4,7;0,3;5;Ps+¯;4;;;;piasek gruby, bia³o-szary z domieszk¹ ¿wiru;nw;szg;IC;0,4;
+114;5;1,3;6,3;G/Gpi;5;;;;glina, szara na pograniczu gliny pylastej;w;tpl/pl;IID;;0,25
+114;6,3;2,7;9;Gpiz//Ppi;22;;;;glina pylasta zwiêz³a, szara przewarstwiona piaskiem pylastym;w;pl;XVID;;0,3
+114;9;3,5;12,5;Ipi;22;;;;i³ pylasty, szary;mw;tpl;XVIC;;0,2
+114;12,5;2,5;15;Ipi;22;;;;i³ pylasty, szary;mw;tpl;XVIB;;0,1
+114;15;;15;;;;;;;;;;;
+115;0;0,4;0,4;Gb;3;;;;gleba, czarna;w;;;;
+115;2;0,5;2,5;Po;4;;;;pospó³ka, bia³a;nw;szg;IB;0,5;
+115;0,4;1;1,4;Ps;4;;;;piasek œredni (zagliniony), jasnoszaro-jasnobr¹zowy;w;szg;IC;0,4;
+115;1,4;0,6;2;Ps;4;1,7;1,7;;piasek œredni, szary;w/nw;szg;IC;0,4;
+115;7;1;8;Ipi;22;;;;i³ pylasty, szaro-zielony;mw;tpl;XVIB;;0,12
+115;2,5;1;3,5;Ipi//Ppi;22;;;;i³ pylasty, szary przewarstwiony piaskiem pylastym;w;tpl;XVIC;;0,15
+115;3,5;3,5;7;Ipi//Ppi;22;;;;i³ pylasty, szary przewarstwiony piaskiem pylastym;mw;tpl;XVIB;;0,05
+115;9;6;15;Ipi//Ppi;22;;;;i³ pylasty, szary przewarstwiony piaskiem pylastym;mw;tpl;XVIB;;0,05
+115;8;1;9;Ppi//Ipi;23;;;;piasek pylasty, szary przewarstwiony i³em pylastym;w;zg;XVA;0,7;
+115;15;;15;;;;;;;;;;;
+116;0;0,2;0,2;Gb;3;;;;gleba, brunatna;w;;;;
+116;6,5;0,7;7,2;Ppi//Ipi;4;;;;piasek pylasty, szary przewarstwiony i³em pylastym;w/nw;szg;IC;0,4;
+116;6;0,5;6,5;Pr+H;4;;;;Piasek gruby + humus, ciemnoszary;nw;szg;IC;0,4;
+116;0,2;0,7;0,9;Ps;4;;;;piasek œredni, jasnoszary;w;szg;IC;0,4;
+116;1,4;4,6;6;Ps;4;2;2;;piasek œredni, jasno¿ó³ty;w/nw;szg;IC;0,4;
+116;7,2;1,8;9;GpiH;5;;;;glina pylasta próchniczna, szara;mw;tpl;IIC;;0,18
+116;9;0,7;9,7;GpiH//Gpi+H;5;;;;Glina pylasta próchniczna, ciemnoszara przewarstwiona glin¹ pylast¹ z domieszk¹ humusu;mw;tpl;IIC;;0,15
+116;0,9;0,5;1,4;Pg//Ps;5;;;;piasek gliniasty, jasnoszaro-jasnobr¹zowy przewarstwiony piaskiem œrednim;w;tpl;IIB;;0,1
+116;9,7;1,3;11;Gpi;22;;;;glina pylasta, jasnoszara;mw;tpl;XVIC;;0,15
+116;11;1;12;Ppi//Ipi;23;;;;piasek pylasty, szary przewarstwiony i³em pylastym;mw/w;zg;XVA;0,7;
+116;12;;12;;;;;;;;;;;
+117;0;0,15;0,15;Gb;3;;;;gleba, czarna;w;;;;
+117;3,75;0,65;4,4;Pip//Ps;20;;;;py³ piaszczysty, ¿ó³ty przewarstwiony piaskiem œrednim;w;pl;IXF;;0,36
+117;4,75;0,75;5,5;Ps;18;4,75;;;piasek œredni, ¿ó³ty;nw;szg;XID;0,43;
+117;5,5;1,55;7,05;Ps;18;;;;piasek œredni, ¿ó³ty;nw;szg;XIC;0,63;
+117;7,05;0,6;7,65;Ps;18;;;;piasek œredni, ¿ó³ty;nw;zg;XIB;0,82;
+117;7,65;0,45;8,1;Ps;18;;;;piasek œredni, ¿ó³ty;nw;szg;XIC;0,59;
+117;8,1;0,45;8,55;Ps;18;;;;piasek œredni, ¿ó³ty;nw;zg;XIB;0,75;
+117;8,55;1,6;10,15;Ps;18;;;;piasek œredni, ¿ó³ty;nw;szg;XIC;0,54;
+117;10,15;0,55;10,7;Ps;18;;;;piasek œredni, ¿ó³ty;nw;zg;XIB;0,71;
+117;10,7;0,75;11,45;Ps;18;;;;piasek œredni, ¿ó³ty;nw;szg;XID;0,46;
+117;2,25;0,35;2,6;Gp//Ps;20;;;;glina piaszczysta, szaro-br¹zowa przewarstwiona piaskiem œrednim;mw;tpl;IXC;;0,07
+117;1,9;0,35;2,25;Gp/Pg;20;2,4;2,4;2;glina piaszczystana na pograniczu piasku gliniastego, jasnoszaro-jasnobr¹zowa;w;pl;IXE;;0,26
+117;0,15;0,7;0,85;Pg//Ps;20;;;;piasek gliniasty przewarstwiony piaskiem œrednim, jasnoszaro-jasnobr¹zowy;mw;tpl;IXB;;0,05
+117;0,85;1,05;1,9;Pg//Ps;20;;;;piasek gliniasty przewarstwiony piaskiem œrednim, jasnoszaro-jasnobr¹zowy;mw;tpl;IXA;;0
+117;2,6;0,4;3;Pg//Ps;20;;;;piasek gliniasty przewarstwiony piaskiem œrednim, jasnoszaro-jasnobr¹zowy;mw;pzw;IXA;;0
+117;3;0,75;3,75;Pip//Ps;20;;;;py³ piaszczysty, ¿ó³ty przewarstwiony piaskiem œrednim;mw;tpl;IXC;;0,1
+117;4,4;0,35;4,75;Pip//Ps;20;;;;py³ piaszczysty, ¿ó³ty przewarstwiony piaskiem œrednim;mw;tpl;IXD;;0,17
+117;11,45;0,55;12;Gpiz/Ipi//Ppi;22;;;;glina pylasta zwiêz³a, szara na pograniczu i³u pylastego przewarstwiona piaskiem pylastym;w;tpl;XVIC;;0,15
+117;12;;12;;;;;;;;;;;
+118;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+118;1,2;1,8;3;Ppi;18;;;;piasek pylasty, jasno¿ó³to-szary;w;szg;XID;0,4;
+118;0,6;0,6;1,2;Ps;18;;;;piasek œredni, jasno¿ó³ty;w;szg;XID;0,4;
+118;3,5;1,3;4,8;Ps;18;4,6;4,6;;piasek œredni (zagliniony), jasnoszaro-br¹zowy;w/nw;szg;XIC;0,5;
+118;6;6;12;Ps;18;;;;piasek œredni (lekko zagliniony), jasnobr¹zowy;nw;szg;XIC;0,5;
+118;3;0,5;3,5;Gpi;20;;;;glina pylasta, br¹zowa;w;tpl;IXD;;0,15
+118;4,8;1,2;6;Pg;20;6;;;piasek gliniasty, ¿ó³ty;w;tpl/pl;IXE;;0,25
+118;0,1;0,5;0,6;Pi;20;;;;py³, br¹zowy;w;tpl;IXD;;0,15
+118;12;;12;;;;;;;;;;;
+119;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+119;3,7;0,2;3,9;Pip;20;;;;py³ piaszczysty, jasnobr¹zowy;w;mpl;IXG;;0,6
+119;7,7;0,6;8,3;Pi;20;;;;py³, jasnobr¹zowy;w;mpl;IXG;;0,6
+119;12,3;0,4;12,7;Pip;20;;;;py³ piaszczysty, jasnobr¹zowy;w;mpl;IXG;;0,51
+119;13,5;4;17,5;Pi;20;;;;py³, jasnoszaro-jasnobr¹zowy;w;mpl;IXG;;0,61
+119;1,5;2,2;3,7;Ps;18;;;;piasek œredni, jasnobr¹zowy;w;szg;XID;0,4;
+119;5,3;2,4;7,7;Ps;18;8,3;8;;piasek œredni (zapylony), jasnobr¹zowy;w;szg;XID;0,4;
+119;8,3;1,7;10;Ps;18;;;;piasek œredni, szary;nw;szg;XID;0,4;
+119;10,7;1,6;12,3;Ps;18;;;;piasek œredni (zapylony), jasnobr¹zowy;nw;szg;XID;0,4;
+119;12,7;0,8;13,5;Ps;18;;;;piasek œredni, jasnobr¹zowy;nw;szg;XID;0,4;
+119;17,5;3,7;21,2;Ps;18;;;;piasek œredni, jasnobr¹zowy;nw;szg;XIC;0,5;
+119;10;0,7;10,7;Gp//Ps;20;;;;glina piaszczysta, br¹zowa przewarstwiona piaskiem œrednim;w;tpl;IXD;;0,2
+119;4,9;0,4;5,3;Pg;20;;;;piasek gliniasty, jasnobr¹zowy;w;tpl;IXD;;0,2
+119;4,5;0,4;4,9;Pi;20;;;4,4;py³, jasnobr¹zowy;w;tpl;IXD;;0,2
+119;0,1;1,4;1,5;Pi//Ps;20;;;;py³, br¹zowy przewarstwiony piaskiem œrednim;w;tpl;IXC;;0,1
+119;3,9;0,6;4,5;Pi/Gpi//Ps;20;;;;py³, jasnobr¹zowy na pograniczu gliny pylastej przewarstwiony piaskiem œrednim;w;tpl;IXD;;0,15
+119;21,2;0,8;22;Ipi//Ppi;22;;;;i³ pylasty, szary przewarstwiony piaskiem pylastym;mw;tpl;XVIB;;0,05
+119;22;;22;;;;;;;;;;;
+120;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+120;1;0,35;1,35;Ps;18;;;;piasek œredni, jasnobr¹zowy;w;szg;XIC;0,58;
+120;1,35;0,65;2;Ps;18;;;;piasek œredni, jasnobr¹zowy;w;szg;XID;0,41;
+120;2;0,9;2,9;Ps;18;;;;piasek œredni, jasnobr¹zowy;w;szg;XID;0,49;
+120;9,8;6,5;16,3;Ps;18;9,8;7,9;;piasek œredni, jasnobr¹zowy;nw;szg;XIC;0,51;
+120;3,9;0,9;4,8;Gp;20;9;7,9;6,2;glina piaszczysta, jasnobr¹zowa;mw;tpl;IXA;;0
+120;2,9;0,6;3,5;Gpi;20;;;;glina pylasta, jasnobr¹zowa;mw;tpl;IXC;;0,14
+120;9,15;0,65;9,8;Gpi;20;;;;glina pylasta, jasnobr¹zowa;mw;tpl;IXC;;0,09
+120;7,4;1,75;9,15;Pg;20;;;;piasek gliniasty, jasnobr¹zowy;mw;tpl;IXA;;0
+120;0,1;0,9;1;Pi;20;;;;py³, jasnobr¹zowy;w;tpl;IXB;;0,04
+120;3,5;0,4;3,9;Pi;20;;;;py³, jasnobr¹zowy;mw/w;pl;IXE;;0,25
+120;4,8;0,55;5,35;Pi;20;;;;py³, jasnobr¹zowy;mw;tpl;IXC;;0,09
+120;5,35;1,45;6,8;Pi;20;;;;py³, jasnobr¹zowy;mw;pzw;IXA;;0
+120;6,8;0,6;7,4;Pi;20;;;;py³, jasnoszaro-jasnobr¹zowy;mw;tpl;IXB;;0,03
+120;16,3;0,2;16,5;Pi;20;;;;py³, jasnobr¹zowy;w;pl;IXE;;0,3
+120;16,5;;16,5;;;;;;;;;;;
+121;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+121;6,8;4,2;11;Pi;20;6,7;6,7;6,8;py³, jasnoszaro-jasnobr¹zowy;w/m;mpl;IXG;;0,6
+121;11,8;1,2;13;Gpi;20;;;;glina pylasta, jasnobr¹zowa;w;pl;IXF;;0,35
+121;13;1;14;Pi;20;;;;py³, jasnobr¹zowy;w;pl;IXF;;0,35
+121;11;0,8;11,8;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;szg;XID;0,4;
+121;0,3;2,7;3;Pg;20;;;;piasek gliniasty, jasnobr¹zowy;w;tpl;IXC;;0,1
+121;0,1;0,2;0,3;Pi;20;;;;py³, jasnobr¹zowy;w;tpl;IXC;;0,1
+121;4,7;2,1;6,8;Pd;21;;;;piasek drobny, jasnobr¹zowy;w/nw;szg;VIII;0,4;
+121;3;1,7;4,7;Ppi//Pip;21;;;;piasek pylasty, jasnobr¹zowy przewarstwiony py³em piaszczystym;w;szg;VIII;0,4;
+121;14;;14;;;;;;;;;;;
+122;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+122;7,1;1,05;8,15;Pip;20;8,15;4,5;;py³ piaszczysty, br¹zowy;w/m;mpl;IXG;;0,5
+122;0,6;0,5;1,1;Ps;18;;;;piasek œredni (zagliniony), br¹zowy;w;szg;XIC;0,54;
+122;1,55;0,3;1,85;Ps;18;;;;piasek œredni (zagliniony), br¹zowy;w;szg;XIC;0,6;
+122;2,35;1,2;3,55;Ps;18;;;4,5;piasek œredni (zagliniony), jasnoszaro-jasnobr¹zowy;w;szg;XIC;0,64;
+122;8,15;0,7;8,85;Ps;18;;;;piasek œredni, br¹zowy;nw;szg;XIC;0,58;
+122;8,85;1,75;10,6;Ps;18;;;;piasek œredni, br¹zowy;nw;bzg;XIA;0,88;
+122;10,6;1,4;12;Ps;18;;;;piasek œredni, br¹zowy;nw;zg;XIB;0,8;
+122;1,1;0,45;1,55;Gp;20;;;;glina piaszczysta, br¹zowa;mw;tpl;IXB;;0,05
+122;1,85;0,5;2,35;Gp;20;;;;glina piaszczysta, br¹zowa;mw;tpl;IXC;;0,1
+122;6,7;0,4;7,1;Gpi;20;;;;glina pylasta, jasnoszara;mw;tpl;IXC;;0,13
+122;0,1;0,5;0,6;Pi;20;;;;py³, jasnobr¹zowy;mw;tpl;IXD;;0,2
+122;3,55;1,9;5,45;Pi;20;;;;py³, jasnoszaro-jasnobr¹zowy;mw;tpl;IXB;;0,03
+122;5,45;1,25;6,7;Pi;20;;;;py³, jasnobr¹zowy;mw;tpl;IXD;;0,19
+122;12;;12;;;;;;;;;;;
+123;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+123;3;1,7;4,7;Gpi;8;;;;glina pylasta, ¿ó³ta;w;mpl;VIF;;0,6
+123;4,7;0,8;5,5;Pg/Gp;8;;;;piasek gliniasty, szary na pograniczu gliny piaszczystej;w;mpl;VIF;;0,6
+123;1;0,3;1,3;Gpi//Pi;8;;;;glina pylasta, jasnoszaro-jasnobr¹zowa przewarstwiona py³em;w;tpl;VIB;;0,1
+123;0,1;0,9;1;Pi;8;;;;py³, jasnoszaro-jasnobr¹zowy;w;tpl;VIB;;0,1
+123;1,3;1,7;3;Pd;9;5,5;2,5;3;piasek drobny, jasnobr¹zowy;w;szg;VA;0,4;
+123;5,5;6,5;12;Ps;18;;;;piasek œredni, jasnoszary;nw;szg;XIC;0,5;
+123;12;;12;;;;;;;;;;;
+124;0;0,2;0,2;Gb;3;;;;gleba, br¹zowa;w;;;;
+124;3;1,5;4,5;Pip;8;;;;py³ piaszczysty, jasnobr¹zowy;w/m;mpl;VIF;;0,6
+124;6,5;0,3;6,8;Gpi;8;;;;glina pylasta, szara;w;pl;VIE;;0,35
+124;9;3;12;G//Ps;8;;;;glina, szara przewarstwiona piaskiem œrednim;w;mpl;VIF;;0,59
+124;12,5;0,5;13;Gp;8;;;;glina piaszczysta, jasnoszara;w;pl;VID;;0,3
+124;6,8;1,8;8,6;Ipi//Pi;8;;;;i³ pylasty, br¹zowo-szary przewarstwiony py³em;w;tpl;VIIB;;0,15
+124;8,6;0,4;9;Ipi//Pi;8;;;;i³ pylasty, szary przewarstwiony py³em;w;tpl;VIIA;;0,1
+124;0,2;0,8;1;Pi;8;;;;py³, jasnoszaro-jasnobr¹zowy;w;tpl;VIB;;0,1
+124;1,6;1,4;3;Pi//Ps;8;;;;py³, jasnoszaro-jasnobr¹zowy przewarstwiony piaskiem œrednim;w;tpl/pl;VID;;0,25
+124;1;0,6;1,6;Pd;9;;;;piasek drobny (zapylony), jasnobr¹zowy;w;szg;VA;0,4;
+124;12;0,5;12,5;Ppi;9;12;;;piasek pylasty, jasnoszary;nw;szg;VA;0,4;
+124;4,5;2;6,5;Ps;9;4,5;3;3;piasek œredni, br¹zowo-¿ó³ty;nw;szg;VA;0,4;
+124;13,7;1,3;15;Gpiz//Ps;22;;;;glina pylasta zwiêz³a, br¹zowo-szara przewarstwiona piaskiem œrednim;w;tpl;XVIB;;0,1
+124;13;0,7;13,7;IH;22;;;;i³ próchniczny, ciemnoszary;w;tpl;XVIC;;0,15
+124;15;;15;;;;;;;;;;;
+125;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+125;1,2;0,4;1,6;Gp;8;1,6;1,6;;glina piaszczysta, ¿ó³ta;w;tpl;VIB;;0,1
+125;0,1;1,1;1,2;Pi;8;;;;py³, jasnobr¹zowo-jasnoszary;w;tpl;VIB;;0,1
+125;1,6;3,1;4,7;Ps;9;;;;piasek œredni, jasnoszary;nw;szg;VA;0,4;
+125;4,7;0,6;5,3;Gpiz/Ipi;22;;;;glina pylasta zwiêz³a, br¹zowa na pograniczu i³u pylastego;w;tpl;XVIB;;0,1
+125;5,3;6,7;12;IH;22;;;;i³ próchniczny, szary;mw;tpl;XVIA;;0,03
+125;12;;12;;;;;;;;;;;
+126;0;0,2;0,2;Pi+H;3;;;;py³, br¹zowy z domieszk¹ humusu;w;;;;
+126;3,2;0,25;3,45;G;17;;;;glina, jasnoszaro-jasnobr¹zowa;mw;tpl;XIID;;0,18
+126;3,45;0,5;3,95;G;17;;;;glina, jasnoszaro-jasnobr¹zowa;mw;tpl;XIIB;;0,03
+126;4,2;0,6;4,8;G;17;;;;glina, jasnoszaro-jasnobr¹zowa;mw;tpl;XIIC;;0,11
+126;7,25;0,25;7,5;Gp;17;;;;glina piaszczysta, szara;mw;tpl;XIID;;0,19
+126;7,5;0,6;8,1;Gp;17;;;;glina piaszczysta, szara;mw;tpl;XIIC;;0,13
+126;8,1;0,4;8,5;Gp;17;;;;glina piaszczysta, szara;mw;tpl;XIIA;;0
+126;8,5;0,35;8,85;Gp;17;;;;glina piaszczysta, szara;mw;tpl;XIIA;;0
+126;6,65;0,6;7,25;Gp/Pg;17;;;;glina piaszczysta, szara na pograniczu piasku gliniastego;mw;tpl;XIIB;;0,01
+126;3,95;0,25;4,2;Pg;17;;;;piasek gliniasty, br¹zowo-szary;mw;pzw;XIIA;;0
+126;9,75;0,75;10,5;Pg;17;;;;piasek gliniasty, szary;mw;tpl;XIIB;;0,01
+126;4,8;0,6;5,4;Ppi;18;;;;piasek pylasty, jasnobr¹zowy;w;zg;XIB;0,75;
+126;5,4;1,25;6,65;Pr/Po;18;5,4;5,4;;piasek gruby, ciemno¿ó³ty na pograniczu pospó³ki;nw;bzg;XIA;0,96;
+126;1,5;1,7;3,2;Ps;18;;;;piasek œredni, jasnoszary;w;zg;XIB;0,71;
+126;8,85;0,9;9,75;Ps;18;8,85;;;piasek œredni, ¿ó³ty;nw;szg;XIC;0,63;
+126;10,5;0,75;11,25;Ps;18;10,5;;;piasek œredni, ¿ó³ty;nw;bzg;XIA;0,85;
+126;11,25;2,25;13,5;Ps;18;;;;piasek œredni, ¿ó³ty;nw;szg;XIC;0,52;
+126;0,2;1,3;1,5;Pi;20;;;;py³, jasnoszary;mw;tpl;IXC;;0,09
+126;14,5;0,5;15;Gpi//Pi;22;;;;glina pylasta na pograniczu py³u, jasnoszara;mw;tpl;XVIC;;0,15
+126;13,5;1;14,5;GpiH//Pi;22;;;;glina pylasta próchniczna, szara przewarstwiona py³em;mw;tpl;XVIB;;0,13
+126;15;;15;;;;;;;;;;;
+127;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+127;0,1;1,1;1,2;Pi+H;8;;;;py³, br¹zowy z domieszk¹ humusu;w;pl;VIE;;0,35
+127;11,5;0,5;12;Pg;17;;;;piasek gliniasty, jasnobr¹zowy;mw/w;pl;XIIE;;0,25
+127;2,7;0,8;3,5;Pg/Pr;17;;;;piasek gliniasty, ciemnobr¹zowy na pograniczu piasku grubego (zaglinionego);w;tpl;XIIC;;0,1
+127;3,5;1,1;4,6;Pd/Ps;18;3,7;3,7;;piasek drobny, jasnobr¹zowy na pograniczu piasku œredniego;w/nw;szg;XIC;0,5;
+127;4,6;6,9;11,5;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;szg;XIC;0,5;
+127;1,2;0,4;1,6;Pi;20;;;;py³, jasnobr¹zowy;w;tpl;IXC;;0,1
+127;1,6;1,1;2,7;Ppi;21;;;;piasek pylasty, jasnobr¹zowy;w;szg;VIII;0,4;
+127;12;;12;;;;;;;;;;;
+128;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+128;10;2;12;Pr+¯;18;;;;piasek gruby, ciemno¿ó³ty z domieszk¹ ¿wiru;nw;zg;XIB;0,7;
+128;3,3;2,7;6;Ps;18;4,1;4,1;;piasek œredni (zapylony), jasno¿ó³ty;w/nw;szg;XID;0,4;
+128;6;4;10;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;szg;XIC;0,5;
+128;0,4;1;1,4;Gpi;20;;;;glina pylasta, br¹zowa;w;tpl;IXD;;0,15
+128;0,1;0,3;0,4;Pi;20;;;;py³, jasnobr¹zowy;w;tpl;IXC;;0,1
+128;2;1,3;3,3;Pi;20;;;;py³, jasnoszaro-jasnobr¹zowy;w;tpl;IXD;;0,15
+128;1,4;0,6;2;Pd;21;;;;piasek drobny, jasnoszary;w;szg;VIII;0,4;
+128;12;;12;;;;;;;;;;;
+129;0;0,2;0,2;Gb;3;;;;gleba, br¹zowa;w;;;;
+129;5,3;1,2;6,5;Pg;17;;;;piasek gliniasty, jasnobr¹zowy;w;mpl;XIIG;;0,6
+129;7;0,8;7,8;Pi//Ps;17;;;;py³, jasnoszaro-jasnobr¹zowy przewarstwiony piaskiem œrednim;m/nw;mpl;XIIG;;0,6
+129;4;0,6;4,6;Pg/Gp+¯;17;;;;piasek gliniasty, br¹zowy  na pograniczu gliny piaszczystej z domieszk¹ ¿wiru;w;tpl;XIIC;;0,1
+129;4,6;0,7;5,3;Ps;18;4,6;4,6;;piasek œredni (zapylony), jasno¿ó³ty;nw;szg;XID;0,4;
+129;6,5;0,5;7;Ps;18;6,5;;;piasek œredni, jasnobr¹zowy;nw;szg;XID;0,4;
+129;7,8;4,2;12;Ps;18;7,8;;;piasek œredni, jasno¿ó³ty;nw;szg;XIC;0,5;
+129;3,3;0,7;4;Ps+¯;18;;;;piasek œredni, ¿ó³ty z domieszk¹ ¿wiru;w;szg;XID;0,4;
+129;0,6;1,3;1,9;Gpi;20;;;;glina pylasta, br¹zowa;w;tpl;IXC;;0,1
+129;0,2;0,4;0,6;Pi;20;;;;py³, jasnoszary;w;tpl;IXC;;0,1
+129;1,9;1,4;3,3;Pd//Pi;21;;;;piasek drobny, jasno¿ó³ty przewarstwiony py³em;w;szg;VIII;0,4;
+129;12;;12;;;;;;;;;;;
+130;0;0,15;0,15;Pi+H (gleba);3;;;;py³, br¹zowy z domieszk¹ humusu;w;;;;
+130;3,3;0,45;3,75;Pi;19;;;;py³, jasnoszary;w;pl;XE;;0,38
+130;3,75;0,45;4,2;Pi;19;;;;py³, jasnoszary;w;mpl;XF;;0,55
+130;4,2;0,7;4,9;Ppi;18;;;;piasek pylasty, jasno¿ó³ty;nw;ln;XIE;0,25;
+130;4,9;0,75;5,65;Ppi;18;;;;piasek pylasty, jasno¿ó³ty;nw;szg;XID;0,44;
+130;5,65;1,3;6,95;Ps;18;;;;piasek œredni, jasnoszary;nw;bzg;XIA;0,85;
+130;6,95;1,9;8,85;Ps;18;;;;piasek œredni, jasnoszary;nw;zg;XIB;0,74;
+130;8,85;3,15;12;Ps;18;;;;piasek œredni, jasnoszary;nw;zg;XIB;0,67;
+130;2,8;0,5;3,3;Pi;19;4,2;3,3;3;py³, jasnoszary;mw;tpl;XB;;0,11
+130;0,6;0,75;1,35;Gpi;20;;;;glina pylasta, jasnobr¹zowa;mw;tpl;IXB;;0,02
+130;0,15;0,45;0,6;Pi;20;;;;py³, jasnobr¹zowy;mw;tpl;IXC;;0,14
+130;1,35;1,45;2,8;Pd//Pi;21;;;;piasek drobny, jasnoszaro-jasno¿ó³ty przewarstwiony py³em;w;szg;VIII;0,48;
+130;12;;12;;;;;;;;;;;
+131;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+131;6,7;1,1;7,8;Pi;19;10,3;9,1;;py³, jasnoszaro-jasnobr¹zowy;w/m;mpl;XF;;0,6
+131;9,1;0,7;9,8;Pi;19;;;;py³, jasnobr¹zowy;m;mpl;XF;;0,6
+131;9,8;0,5;10,3;Pip//Ps;19;;;;py³ piaszczysty, szary przewarstwiony piaskiem œrednim;m/nw;mpl;XF;;0,6
+131;2;4,7;6,7;Ps;18;;;6,7;piasek œredni, ¿ó³ty;w;szg;XID;0,4;
+131;10,3;0,7;11;Ps;18;;;;piasek œredni, ¿ó³ty;nw;szg;XIC;0,5;
+131;12,5;1;13,5;Ps;18;;;;piasek œredni, ¿ó³ty;nw;szg;XIC;0,5;
+131;11;1,5;12,5;Ps//Ps+¯;18;;;;piasek œredni, ciemno¿ó³ty przewarstwiony piaskiem grubym + ¿wir;nw;szg;XIC;0,5;
+131;7,8;1,3;9,1;Pip;19;;;;py³ piaszczysty, szary;w;tpl;XC;;0,15
+131;0,9;1,1;2;Gpi;20;;;;glina pylasta, jasnoszaro-jasnobr¹zowa;w;tpl;IXC;;0,1
+131;0,1;0,8;0,9;Pi;20;;;;py³, jasnobr¹zowy;w;tpl;IXC;;0,1
+131;13,5;;13,5;;;;;;;;;;;
+132;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+132;2,8;0,3;3,1;Pi;19;;;;py³, jasnoszary;w;pl;XE;;0,35
+132;6,5;0,4;6,9;Pip;19;;;;py³ piaszczysty, szary;m;mpl;XF;;0,6
+132;8,3;1,2;9,5;Pg;19;;;;piasek gliniasty, szary;m;mpl;XF;;0,6
+132;9,5;1,5;11;Pip//Ps;19;;;;py³ piaszczysty, szary przewarstwiony piaskiem œrednim;m/nw;mpl;XF;;0,6
+132;0,1;0,2;0,3;PiH;8;;;;py³ próchniczy, ciemnoszary;w;tpl;VIA;;0,05
+132;1,6;1,2;2,8;Ps;18;;;;piasek œredni, jasno¿ó³ty;w;szg;XIC;0,5;
+132;3,1;3,4;6,5;Ps;18;3,4;3,4;;piasek œredni, szary;w/nw;szg;XIC;0,5;
+132;6,9;1,4;8,3;Ps;18;;;;piasek œredni, ciemno¿ó³ty;nw;szg;XID;0,4;
+132;11;1;12;Ps;18;;;;piasek œredni, szary;nw;szg;XIC;0,5;
+132;13;0,5;13,5;Ps;18;;;;piasek œredni, szary;nw;szg;XIC;0,5;
+132;13,5;0,5;14;Ps//Pg+¯;18;;;;piasek œredni, szary przewarstwiony piaskiem gliniastym + ¿wir;nw;szg;XIC;0,5;
+132;12;1;13;Ps//Pi;18;;;;piasek œredni, szary przewarstwiony py³em;nw;szg;XIC;0,5;
+132;0,3;1,3;1,6;Pi;20;;;;py³, jasnobr¹zowy;w;tpl;IXC;;0,1
+132;14;;14;;;;;;;;;;;
+133;0;0,5;0,5;Gb;3;;;;gleba, czarna;mw;;;;
+133;6,45;1,4;7,85;Ps;18;;;;piasek œredni, szaro-br¹zowy;nw;ln;XIE;0,27;
+133;7,85;0,8;8,65;Pip;19;;;;py³ piaszczysty, szaro-br¹zowy;w;pl;XE;;0,44
+133;1,65;0,5;2,15;Pd;18;4;4;;piasek drobny, jasnobr¹zowy;mw;zg;XIB;0,73;
+133;2,15;0,45;2,6;Pd;18;;;;piasek drobny, jasnobr¹zowy;mw;szg;XIC;0,63;
+133;2,6;0,6;3,2;Pd//Pi;18;;;;piasek drobny, jasnobr¹zowy przewarstwiony py³em;mw;szg;XIC;0,55;
+133;3,2;0,7;3,9;Pd//Pi;18;;;;piasek drobny, jasnobr¹zowy przewarstwiony py³em;mw;zg;XIB;0,73;
+133;3,9;0,3;4,2;Pd//Pi;18;;;;piasek drobny, jasnobr¹zowy przewarstwiony py³em;w/nw;szg;XID;0,41;
+133;4,4;0,8;5,2;Ps;18;4,4;4;;piasek œredni, szaro-br¹zowy;nw;zg;XIB;0,72;
+133;5,2;1,25;6,45;Ps;18;;;;piasek œredni, szaro-br¹zowy;nw;szg;XIC;0,57;
+133;11,9;0,1;12;Ps;18;11,9;;;piasek œredni, szary;nw;szg;XID;0,47;
+133;8,65;1,05;9,7;G/Gpi;19;;;;glina, szaro-br¹zowa na pograniczu gliny pylastej;mw;tpl;XB;;0,11
+133;10,4;1,2;11,6;G/Gpi;19;;;;glina, szaro-br¹zowa na pograniczu gliny pylastej;mw;tpl;XA;;0,01
+133;11,6;0,3;11,9;G/Gpi;19;;;;glina, szaro-br¹zowa na pograniczu gliny pylastej;mw;tpl;XC;;0,15
+133;4,2;0,2;4,4;Pi//Ps;19;;;;py³, jasnoszaro-br¹zowy przewarstwiony piaskiem œrednim;w;pl;XD;;0,31
+133;9,7;0,7;10,4;Pip;19;;;;py³ piaszczysty, szaro-br¹zowy;mw;pzw;XA;;0
+133;0,8;0,55;1,35;Gpi;20;;;;glina pylasta, szaro-br¹zowa;mw;tpl;IXC;;0,09
+133;1,35;0,3;1,65;Gpi;20;;;;glina pylasta, szaro-br¹zowa;mw;pzw;IXA;;0
+133;0,5;0,3;0,8;Pi;20;;;;py³, szaro-br¹zowy;mw;tpl;IXC;;0,1
+133;12;;12;;;;;;;;;;;
+134;0;0,1;0,1;Gb;3;;;;gleba, szaro-br¹zowa;mw;;;;
+134;5,5;1,1;6,6;Pip;19;;;;py³ piaszczysty, jasno¿ó³ty;nw;mpl;XF;;0,6
+134;7,3;0,7;8;Gp;17;;;;glina piaszczysta, jasnoszara;w;tpl;XIIF;;0,35
+134;8;1,5;9,5;Gp+¯;17;;;;glina piaszczysta + ¿wir, szaro-br¹zowa;w;tpl;XIID;;0,16
+134;9,5;0,5;10;Pg;17;;;;piasek gliniasty, szary;w;tpl;XIID;;0,2
+134;1,6;1,4;3;Ps;18;;;;piasek œredni, jasno¿ó³ty;mw;szg;XID;0,4;
+134;3,7;1,8;5,5;Ps;18;;;;piasek œredni, jasno¿ó³ty;w/nw;szg;XID;0,4;
+134;10;5;15;Ps;18;10;;;piasek œredni, jasno¿ó³ty;nw;szg;XIC;0,5;
+134;6,6;0,7;7,3;Ps//Pi;18;6,6;;;piasek œredni, jasnobr¹zowy przewarstwiony py³em;m/nw;szg;XID;0,4;
+134;3;0,7;3,7;Pip//Ps;19;;;;py³ piaszczysty, szaro-br¹zowy przewarstwiony piaskiem œrednim;w;tpl/pl;XD;;0,25
+134;0,6;1;1,6;Gpi;20;;;;glina pylasta, jasnobr¹zowa;w;tpl;IXC;;0,1
+134;0,1;0,5;0,6;Pi;20;4,4;4,4;;py³, jasnobr¹zowy;w;tpl;IXB;;0,05
+134;15;;15;;;;;;;;;;;
+135;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+135;1,4;1,2;2,6;Pip//Ps;5;1,9;1,9;;py³ piaszczysty, jasnoszary przewarstwiony piaskiem œrednim;w/nw;mpl;IIF;;0,6
+135;2,6;1,9;4,5;PiH;5;;;;py³ próchniczy, ciemnoszary;w/m;mpl;IIF;;0,6
+135;5,5;0,7;6,2;Ps;4;5,5;;;piasek œredni, szary;nw;szg;IC;0,4;
+135;6,2;1,2;7,4;Gpi//Gp//Ps;5;;;;glina pylasta, jasnoszara przewarstwiona glin¹ piaszczyst¹ i piaskiem œrednim;w;tpl;IIC;;0,15
+135;0,1;1,3;1,4;Gpi//Pi;5;;;;glina pylasta, jasnoszara przewarstwiona py³em;w;tpl;IIC;;0,15
+135;4,5;0,4;4,9;Gpi//Pi;5;;;;glina pylasta, jasnoszara przewarstwiona py³em;w;tpl/pl;IID;;0,25
+135;4,9;0,6;5,5;Gpi+H;5;;;;glina pylasta, ciemnoszara z domieszk¹ humusu;w;tpl;IIC;;0,15
+135;7,4;4,6;12;Ps;18;7,4;;;piasek œredni, jasnoszary;nw;szg;XIC;0,5;
+135;12;;12;;;;;;;;;;;
+136;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+136;2,6;0,7;3,3;Pi//Ps;5;2,8;2,8;;py³, jasnobr¹zowy przewarstwiony piaskiem œrednim;w/nw;pl;IIE;;0,35
+136;3,9;1;4,9;Gpi//Ps;5;;;;glina pylasta, jasnoszara przewarstwiona piaskiem œrednim;nw/w;pl;IIE;;0,35
+136;6;0,5;6,5;Gpi//Ps;5;;;;glina pylasta, jasnoszara przewarstwiona piaskiem œrednim;w;pl;IIE;;0,35
+136;7,2;0,4;7,6;Nmg;3;;;;namu³ gliniasty, czarno-szary;w;tpl;IV;;0,16
+136;3,3;0,6;3,9;Ps;4;;;;piasek œredni, jasno¿ó³ty;nw;szg;IC;0,4;
+136;6,5;0,6;7,1;Ps//Gpi;4;6,5;;;piasek œredni, jasnoszary przewarstwiony glin¹ pylast¹;nw/w;szg;IC;0,4;
+136;7,6;0,3;7,9;Ps//Pi+H;4;7,6;;;piasek œredni, ciemnoszary przewarstwiony py³em z domieszk¹ humusu;nw;szg;IC;0,4;
+136;4,9;1,1;6;G;5;;;;glina, jasnoszaro-jasnobr¹zowa;w;tpl;IIC;;0,15
+136;7,9;1,6;9,5;Gpi//G//Gp;5;;;;glina pylasta, jasnoszara przewarstwiona glin¹ i glin¹ piaszczyst¹;w;tpl;IIC;;0,15
+136;2;0,6;2,6;Gpi//Pi;5;;;;glina pylasta, jasnobr¹zowo-jasnoszara przewarstwiona py³em;w;tpl;IIC;;0,15
+136;7,1;0,1;7,2;Gpiz;5;;;;glina pylasta zwiêz³a, jasnobr¹zowa;w;tpl;IIC;;0,15
+136;0,1;1,9;2;Pi;5;;;;py³, jasno¿ó³to-jasnoszary;w;tpl;IIC;;0,15
+136;9,5;2,5;12;Ps;18;9,5;;;piasek œredni, jasnoszary;nw;szg;XIC;0,5;
+136;12;;12;;;;;;;;;;;
+137;0;0,2;0,2;Gb;3;;;;gleba, czarna;w;;;;
+137;5,1;1,3;6,4;Gpi//Ppi;5;5,1;5,1;;glina pylasta, jasnoszara przewarstwiona piaskiem pylastym;w;pl;IIE;;0,4
+137;8,8;0,3;9,1;T;3;;;;Torf, brunatny;w;tpl;IV;;0,18
+137;9,6;0,8;10,4;GpiH//Nmp;5;;;;Glina pylasta próchniczna, czarna przewarstiona namu³em piaszczystym;w;mpl;IIF;;0,6
+137;1,1;1,3;2,4;Ps;4;;;;piasek œredni, jasno¿ó³ty;w/nw;szg;IC;0,4;
+137;3,7;0,7;4,4;Ps;4;;;;piasek œredni, jasnobr¹zowy;w;szg;IC;0,4;
+137;0,2;0,9;1,1;Gp;5;;;;glina piaszczysta, br¹zowa;w;tpl;IIC;;0,15
+137;2,4;1,3;3,7;Gp//Ps;5;;;;glina piaszczysta, jasnobr¹zowo-jasnoszara przewarstwiona piaskiem œrednim;w;tpl;IIC;;0,15
+137;6,4;2,4;8,8;Gpi;5;10,4;;;glina pylasta, jasnobr¹zowo-jasnoszara;w;tpl;IIC;;0,15
+137;4,4;0,7;5,1;Gpi//Ppi;5;;;;glina pylasta, jasnoszara przewarstwiona piaskiem pylastym;w;tpl;IIC;;0,2
+137;9,1;0,5;9,6;Ipi/Gpiz;5;;;;i³ pylasty, szary na pograniczu gliny pylastej zwiêz³ej;w;tpl;IIIA;;0,15
+137;10,4;0,6;11;Ps//Gp;18;10,4;;;piasek œredni, szaro-jasnobr¹zowy;nw;szg;XIC;0,5;
+137;11;2,5;13,5;Gpi;19;;;;glina pylasta, szara;w;tpl;XC;;0,2
+137;13,5;;13,5;;;;;;;;;;;
+138;0;0,2;0,2;Gb;3;3,4;3,4;;gleba, czarna;w;;;;
+138;3,8;0,3;4,1;Gp;5;;;;glina piaszczysta, jasnoszaro-jasnobr¹zowa;w;pl;IIE;;0,4
+138;4,1;1;5,1;Gp;5;;;;glina piaszczysta, jasnoszaro-jasnobr¹zowa;w;mpl;IIF;;0,6
+138;5,1;0,9;6;Gpi;5;;;;glina pylasta, jasnobr¹zowa;w;mpl/pl;IIF;;0,5
+138;6;0,8;6,8;Gpi;5;;;;glina pylasta, jasnobr¹zowa;w;pl;IIE;;0,4
+138;6,8;1,7;8,5;Gpi+H;5;;;;glina pylasta, szara z domieszk¹ humusu;w;mpl;IIF;;0,6
+138;1,6;1,8;3,4;Ps;4;;;;piasek œredni, jasnoszaro-jasnobr¹zowy;w/nw;szg;IC;0,4;
+138;1,1;0,2;1,3;Ps//Pg;4;;;;piasek œredni, jasnoszaro-jasnobr¹zowy przewarstwiony piaskiem gliniastym;w;szg;IC;0,4;
+138;1,3;0,3;1,6;Gp;5;;;;glina piaszczysta, jasnoszaro-jasnobr¹zowa;w;tpl;IIC;;0,15
+138;3,4;0,2;3,6;Gpi;5;;;;glina pylasta, br¹zowa;w;pl;IID;;0,3
+138;3,6;0,2;3,8;Gpiz;5;;;;glina pylasta zwiêz³a, jasnoszara;w;tpl;IIC;;0,15
+138;0,2;0,5;0,7;Pi;5;;;;py³, jasnoszaro-jasnobr¹zowy;w;tpl;IIB;;0,1
+138;0,7;0,4;1,1;Pi//Pg;5;;;;py³, jasnoszaro-jasnobr¹zowy przewarstwiony piaskiem gliniastym;w;tpl;IIB;;0,1
+138;8,5;3,5;12;Ps;18;8,5;;;piasek œredni, szary;nw;szg;XIC;0,5;
+138;12;;12;;;;;;;;;;;
+139;0;0,2;0,2;Gb;3;;;;gleba, czarna;w;;;;
+139;5,55;1,2;6,75;Pip/Ppi;20;;;;py³ piaszczysty, jasno¿ó³ty na pograniczu piasku pylastego;w;pl;IXF;;0,43
+139;8,15;1,4;9,55;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;ln;XIE;0,31;
+139;9,55;1,55;11,1;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;ln;XIE;0,02;
+139;11,1;0,65;11,75;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;ln;XIE;0,16;
+139;2,1;0,95;3,05;Ps;18;;;;piasek œredni, jasno¿ó³ty;w;zg;XIB;0,81;
+139;3,05;0,6;3,65;Ps;18;3,7;3,7;;piasek œredni, jasno¿ó³ty;w/nw;bzg;XIA;0,91;
+139;3,65;0,6;4,25;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;zg;XIB;0,84;
+139;4,25;0,35;4,6;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;szg;XIC;0,54;
+139;6,75;1,4;8,15;Ps;18;6,75;;;piasek œredni, jasno¿ó³ty;nw;zg;XIB;0,67;
+139;11,75;1,75;13,5;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;zg;XIB;0,82;
+139;13,5;0,5;14;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;zg;XIB;0,68;
+139;1,65;0,45;2,1;Ps(g)/Pg;18;;;;piasek œredni zagliniony, br¹zowy na pograniczu piasku gliniastego;mw;szg;XIC;0,59;
+139;1,25;0,4;1,65;Pg//Ps;19;;;;piasek gliniasty, br¹zowy przewarstwiony piaskiem œrednim;mw;tpl;XC;;0,16
+139;0,2;1,05;1,25;Pi;20;;;;py³, jasnoszaro-jasnobr¹zowy;mw;tpl;IXB;;0,05
+139;4,6;0,95;5,55;Pip/Ppi;20;;;;py³ piaszczysty, jasno¿ó³ty na pograniczu piasku pylastego;w;pl;IXE;;0,29
+139;14;;14;;;;;;;;;;;
+140;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+140;2;0,8;2,8;Ps;18;;;;piasek œredni, jasno szaro-br¹zowy;w;szg;XIC;0,5;
+140;2,8;9,2;12;Ps;18;2,8;2,8;;piasek œredni, jasno szaro-br¹zowy;nw;szg;XIC;0,5;
+140;1;1;2;Pg//Ps;19;;;;piasek gliniasty, jasnobr¹zowy przewarstwiony piaskiem œrednim;w;tpl;XC;;0,2
+140;0,1;0,9;1;Gpi//Pi;20;;;;glina pylasta, jasnobr¹zowa przewarstwiona py³em;w;tpl;IXD;;0,2
+140;12;;12;;;;;;;;;;;
+141;0;0,1;0,1;Gb;3;;;;gleba, czarna;w;;;;
+141;8;0,7;8,7;Gpi/Ps;17;;;;glina pylasta, szara przewarstwiona piaskiem œrednim;w;mpl;XIIG;;0,5
+141;10,7;1,3;12;Ppi;18;2,8;2,8;;piasek pylasty, jasnoszary;nw;szg;XIC;0,5;
+141;6;2;8;Pr;18;;;;piasek gruby, ¿ó³ty;nw;szg;XID;0,4;
+141;2,4;3,6;6;Pr//Ps;18;;;;piasek gruby, br¹zowy przewarstwiony piaskiem œrednim;w/nw;szg;XID;0,4;
+141;8,7;2;10,7;Ps;18;8,7;;;piasek œredni, ¿ó³ty;nw;szg;XIC;0,5;
+141;1,4;1;2,4;Ps//Pi;18;;;;piasek œredni, jasnobr¹zowy przewarstwiony py³em;w;szg;XID;0,4;
+141;0,1;1,3;1,4;Pi;20;;;;py³, jasnobr¹zowy;w;tpl;IXD;;0,2
+141;12;;12;;;;;;;;;;;
+142;0;0,2;0,2;Gb;3;;;;gleba, czarna;w;;;;
+142;1,3;1,7;3;Ps;18;;;;piasek œredni, jasnobr¹zowo-jasnoszary;w;szg;XID;0,4;
+142;3,3;6;9,3;Ps;18;;;;piasek œredni, jasnoszary;w/nw;szg;XIC;0,5;
+142;3;0,3;3,3;Ps//G;18;;;;piasek œredni, jasnobr¹zowo-jasnoszary przewarstwiony glin¹;w;szg;XID;0,4;
+142;9,3;1,2;10,5;Ps/Pi;18;;;;piasek œredni, jasnobr¹zowy przewarstwiony py³em;nw/m;szg;XIC;0,5;
+142;10,5;4,5;15;Ps/Pr;18;3,7;3,7;;piasek œredni, jasnobr¹zowy przewarstwiony piaskiem grubym;nw;szg;XIC;0,5;
+142;1,2;0,1;1,3;Gp;20;;;;glina piaszczysta, jasnobr¹zowa;w;tpl;IXD;;0,2
+142;0,6;0,6;1,2;Gpi//Pi;20;;;;glina pylasta, jasnobr¹zowa przewarstwiona py³em;w;tpl;IXD;;0,2
+142;0,2;0,4;0,6;Pi;20;;;;py³, jasnobr¹zowy;w;tpl;IXC;;0,1
+142;15;;15;;;;;;;;;;;
+143;0;0,1;0,1;Gb;3;;;;gleba, szaro-br¹zowa;w;;;;
+143;7,7;0,8;8,5;Gpi;19;;;;glina pylasta, szaro-br¹zowa;w;pl;XE;;0,35
+143;10;2,8;12,8;Gpi;17;;;;glina pylasta, jasnoszara;w;mpl;XIIG;;0,6
+143;1,5;6,2;7,7;Ps;18;;;;piasek œredni, jasno¿ó³ty;w/nw;szg;XID;0,4;
+143;9,3;0,7;10;Ps;18;9,3;;;piasek œredni, szary;nw;szg;XIC;0,5;
+143;12,8;3,2;16;Ps+¯;18;12,8;;;Piasek œredni + ¿wir, szary;nw;zg;XIB;0,7;
+143;8,5;0,8;9,3;Gpi;19;;;;glina pylasta, szaro-br¹zowa;w;tpl;XD;;0,25
+143;0,5;1;1,5;Gp;20;3,4;3,4;;glina piaszczysta, jasno¿ó³ta;w;tpl;IXD;;0,15
+143;0,1;0,4;0,5;Pi;20;;;;py³, jasnobr¹zowy;mw;tpl;IXB;;0,05
+143;16;;16;;;;;;;;;;;
+144;0;0,1;0,1;Gb;3;;;;gleba, szaro-br¹zowa;mw;;;;
+144;7,9;0,7;8,6;Gp;17;;;;glina piaszczysta, szaro-br¹zowa;mw;tpl;XIID;;0,15
+144;8,8;0,5;9,3;Gp;17;;;;glina piaszczysta, szaro-br¹zowa;mw;tpl;XIID;;0,2
+144;9,3;0,25;9,55;Gp;17;;;;glina piaszczysta, ciemnobr¹zowa;mw;tpl;XIIB;;0,03
+144;1,25;1,9;3,15;Ps;18;;;;piasek œredni, jasno¿ó³ty;w;szg;XIC;0,62;
+144;3,15;4,3;7,45;Ps;18;;;;piasek œredni, jasno¿ó³ty;w/nw;zg;XIB;0,75;
+144;7,45;0,45;7,9;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;szg;XID;0,49;
+144;8,6;0,2;8,8;Ps;18;8,6;;;piasek œredni, jasno¿ó³ty;nw;szg;XID;0,38;
+144;9,55;1,25;10,8;Ps;18;9,55;;;piasek œredni, jasno¿ó³ty;nw;bzg;XIA;0,9;
+144;10,8;0,45;11,25;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;bzg;XIA;0,98;
+144;11,25;3,75;15;Ps;18;;;;piasek œredni, jasno¿ó³ty;nw;zg;XIB;0,83;
+144;0,5;0,75;1,25;Gpi;20;;;;glina pylasta, br¹zowa;mw;tpl;IXC;;0,13
+144;0,1;0,4;0,5;Pi;20;3,3;3,3;;py³, szaro-br¹zowy;mw;tpl;IXC;;0,13
+144;15;;15;;;;;;;;;;;
+145;0;0,4;0,4;GpiH;5;0;0;;Glina pylasta próchniczna, br¹zowa;w;mpl;IIF;;0,6
+145;2,2;0,5;2,7;Gpi;19;;;;glina pylasta, jasnobr¹zowa;w;pl;XE;;0,4
+145;4;4,2;8,2;Ps;18;;;;piasek œredni, jasnoszary;nw;szg;XIC;0,5;
+145;8,2;0,8;9;Ps//Pi;18;;;;piasek œredni, szaro-jasnobr¹zowy przewarstwiony py³em;nw;szg;XIC;0,5;
+145;1,4;0,8;2,2;Ps+Pi;18;1,4;;;piasek œredni, jasnoszary z domieszk¹ py³u;nw;szg;XID;0,4;
+145;2,7;1,3;4;Ps+Pi;18;2,7;;;piasek œredni, jasnoszary z domieszk¹ py³u;nw;szg;XIC;0,5;
+145;9;3;12;Ps+Pi;18;;;;piasek œredni, jasnobr¹zowy z domieszk¹ py³u;nw;zg;XIB;0,7;
+145;0,4;1;1,4;Pi;19;;;;py³, jasnobr¹zowo-jasnoszary;w;tpl;XC;;0,15
+145;12;;12;;;;;;;;;;;
+146;0;0,1;0,1;Gb;3;;;;gleba, brunatna;w;;;;
+146;0,8;1,2;2;Pg;5;;;;piasek gliniasty, br¹zowo-rdzawy;w;pl;IIE;;0,35
+146;3,6;1,1;4,7;Pi;5;;;;py³, szary;m;mpl;IIF;;0,6
+146;4,7;0,8;5,5;Pd;4;4,7;;;piasek drobny, szary;nw;ln;ID;0,3;
+146;5,5;1,8;7,3;Pi/Pip+H;5;;;;py³, ciemnoszary na pograniczu py³u piaszczystego z domieszk¹ humusu;m;pl/mpl;IIF;;0,5
+146;9,3;1;10,3;Pg//Nm;5;;;;piasek gliniasty, jasnobr¹zowo-szary przewarstwiony namu³em;w/m;pl;IIE;;0,35
+146;2;0,7;2,7;Pd;4;;;;piasek drobny, jasnobr¹zowo-szary;w;szg;IC;0,4;
+146;2,7;0,3;3;Pd;4;2,7;2,7;;piasek drobny, jasnobr¹zowy;nw;szg;IC;0,4;
+146;0,1;0,3;0,4;Ppi;4;;;;piasek pylasty, br¹zowy;mw;szg;IC;0,4;
+146;3;0,6;3,6;Pr+¯;4;;;;piasek gruby, ciemnobr¹zowy z domieszk¹ ¿wiru;nw;szg;IC;0,4;
+146;7,3;2;9,3;Ps;4;7,3;;;piasek œredni, jasnobr¹zowy;nw;szg;IC;0,4;
+146;0,4;0,4;0,8;Pi//Ppi;5;;;;py³, jasnobr¹zowo-szary przewarstwiony piaskiem pylastym;mw/w;pl;IID;;0,3
+146;10,8;4,2;15;Pr;18;;;;piasek gruby, br¹zowy;nw;zg;XIB;0,7;
+146;10,3;0,5;10,8;Ps;18;10,3;;;piasek œredni, br¹zowo-szary;nw;zg;XIB;0,7;
+146;15;;15;;;;;;;;;;;
+147;0;0,1;0,1;Gb;3;;;;gleba, brunatna;w;;;;
+147;3,5;1,2;4,7;Pi;5;;;;py³, szary;m;mpl;IIF;;0,6
+147;8,7;0,6;9,3;Pi/Pip;5;;;;py³, szary na pograniczu py³u piaszczystego;m;pl;IIE;;0,45
+147;1,4;0,5;1,9;Pd;4;;;;piasek drobny, jasnoszary;w;szg;IC;0,4;
+147;6,5;2,2;8,7;Pd;4;;;;piasek drobny, szary;nw;szg;IC;0,4;
+147;4,7;1,8;6,5;Pd/Ps;4;4,7;;;piasek drobny, szary na pograniczu piasku œredniego;nw;szg;IC;0,4;
+147;2,5;0,6;3,1;Pr+¯;4;;;;piasek gruby, ciemnobr¹zowy z domieszk¹ ¿wiru;nw;szg;IC;0,4;
+147;1,9;0,6;2,5;Ps;4;1,9;1,9;;piasek œredni, jasnoszaro-br¹zowy;nw;szg;IC;0,4;
+147;3,1;0,4;3,5;Ps/Pg;4;;;;piasek œredni, szary na pograniczu piasku gliniastego;nw;szg;IC;0,4;
+147;9,3;1,4;10,7;Pi;5;;;;py³, szary;w;tpl/pl;IID;;0,25
+147;0,1;1,3;1,4;Pi//Ppi;5;;;;py³, jasnobr¹zowo-szary przewarstwiony piaskiem pylastym;s/mw;tpl;IIB;;0,05
+147;10,7;3,3;14;Pd;18;10,7;;;piasek drobny, szary;nw;zg;XIB;0,7;
+147;14;1;15;Ps;18;;;;piasek œredni, br¹zowy;nw;zg;XIB;0,7;
+147;15;;15;;;;;;;;;;;
+148;0;0,1;0,1;Gb;3;;;;gleba, brunatna;w;;;;
+148;2,7;0,3;3;Pip/Pg;5;;;;py³ piaszczysty, szary na pograniczu piasku gliniastego;m;pl/mpl;IIF;;0,5
+148;7,9;1,6;9,5;Pip+H;5;;;;py³ piaszczysty, szary z domieszk¹ humusu;m;mpl;IIF;;0,6
+148;9,5;1;10,5;Pi;5;;;;py³, szary;w/m;pl;IIE;;0,35
+148;1,3;1,1;2,4;Pd;4;1,4;1,4;;piasek drobny, szary;w/nw;szg;IC;0,4;
+148;3;1,7;4,7;Pd//Pip;4;3;;;piasek drobny, szary przewarstwiony py³em piaszczystym;nw;szg;IC;0,4;
+148;0,9;0,4;1,3;Ppi;4;;;;piasek pylasty, jasnoszary;w;szg;IC;0,4;
+148;4,7;3,2;7,9;Ps;4;;;;piasek œredni, szary;nw;szg;IC;0,4;
+148;10,5;3;13,5;Ps;4;10,5;;;piasek œredni, szary;nw;szg;IB;0,5;
+148;2,4;0,3;2,7;¯;4;;;;¿wir, bia³o-szary;nw;szg;IC;0,4;
+148;0,1;0,8;0,9;Pi//Ppi;5;;;;py³, jasnoszaro-rdzawy przewarstwiony piaskiem pylastym;s;tpl;IIB;;0,05
+148;13,5;1,5;15;Ps;18;;;;piasek œredni, br¹zowy;nw;zg;XIB;0,7;
+148;15;;15;;;;;;;;;;;
+149;0;0,2;0,2;Gb;3;;;;gleba, czarna;w;;;;
+149;7;1;8;Pi;5;;;;py³, ciemnoszary;w/m;mpl;IIF;;0,6
+149;2;1,5;3,5;Po;4;;;;pospó³ka, jasnoszara;nw;szg;IC;0,4;
+149;4;3;7;Ps;4;;;;piasek œredni, szary;nw;szg;IC;0,4;
+149;8;1;9;Ps;4;8;;;piasek œredni, jasnoszary;nw;szg;IB;0,5;
+149;1,1;0,9;2;Ps//Pi;4;1,1;1,1;;piasek œredni, jasnoszary przewarstwiony py³em;nw;szg;IC;0,4;
+149;9;6;15;Ps//Pr;4;;;;piasek œredni, jasno¿ó³ty przewarstwiony piaskiem grubym;nw;szg;IB;0,5;
+149;3,5;0,5;4;Ps+¯;4;;;;Piasek œredni + ¿wir, szary;nw;szg;IC;0,4;
+149;0,2;0,9;1,1;Gpi+H;5;;;;glina pylasta, ciemnobr¹zowa z domiszk¹ humusu;w;tpl;IIC;;0,15
+149;15;;15;;;;;;;;;;;
+150;0;0,4;0,4;T;3;0,1;0,1;;Torf, brunatny;w;;IV;;
+150;2,5;0,7;3,2;Po;4;;;;pospó³ka, jasnoszara;nw;szg;IB;0,5;
+150;1,4;1,1;2,5;Ps;4;;;;piasek œredni, jasnoszary;nw;szg;IC;0,4;
+150;3,2;11,8;15;Ps;4;;;;piasek œredni, szary;nw;szg;IB;0,5;
+150;0,4;1;1,4;Pi+H;5;1,4;0,1;;py³, jasnoszary z domieszk¹ humusu;w;tpl;IIC;;0,15
+150;15;;15;;;;;;;;;;;
+151;0;0,2;0,2;Gb;3;;;;gleba, czarna;w;;;;
+151;0,2;0,5;0,7;Pi;5;0,7;0,4;;py³, jasnoszary;w;pl;IIE;;0,4
+151;0,7;0,8;1,5;Pi//Ps;5;;;;py³, jasnoszary przewarstwiony piaskiem œrednim;m/nw;pl;IIE;;0,35
+151;1,5;13,5;15;Ps;4;1,5;;;piasek œredni, jasnoszary;nw;szg;IB;0,5;
+151;15;;15;;;;;;;;;;;
+152;0;0,3;0,3;Gb;3;1,4;0,8;;gleba, ciemnoszara;w;;;;
+152;0,3;1,1;1,4;Pi//Pip;5;;;;py³, jasnoszary przewarstwiony py³em piaszczystym;w;pl;IIE;;0,35
+152;1,4;0,2;1,6;Pi//Ps;5;;;;py³, szary przewarstwiony piaskiem œrednim;m/nw;mpl;IIF;;0,6
+152;6,6;0,4;7;Pip;5;;;;py³ piaszczysty, szary;m/nw;mpl;IIF;;0,6
+152;9;0,6;9,6;Gpi//Pi;5;;;;glina pylasta, jasnoszara przewarstwiona py³em;w;mpl;IIF;;0,6
+152;9,6;1,1;10,7;PiH;5;;;;py³ próchniczy, br¹zowy;w;pl;IIE;;0,4
+152;1,6;0,9;2,5;Ps;4;1,6;0,8;;piasek œredni, jasnoszary;nw;szg;IC;0,4;
+152;7;1,5;8,5;Ps;4;7;;;piasek œredni, jasnoszary;nw;szg;IC;0,4;
+152;10,7;5,3;16;Ps;4;10,7;;;piasek œredni, jasnoszary;nw;szg;IB;0,5;
+152;8,5;0,5;9;Ps//Pi;4;;;;piasek œredni, szary przewarstwiony py³em;m/nw;szg;IC;0,4;
+152;2,5;4,1;6,6;Ps+¯;4;;;;Piasek œredni + ¿wir, jasnoszary;nw;szg;IC;0,4;
+152;16;;16;;;;;;;;;;;
+153;0,2;2,1;2,3;Nm;3;;;;namu³, ciemnoszary;w;mpl;IV;;0,6
+153;2,3;2,1;4,4;Ps;4;;;;piasek œredni, jasnoszary;nw;szg;IC;0,4;
+153;6,1;8,9;15;Ps;4;6,1;;;piasek œredni, jasnoszary;nw;szg;IB;0,5;
+153;0;0,2;0,2;Pi;5;2,3;1,2;;py³, jasnobr¹zowy;mw;tpl;IIB;;0,1
+153;4,4;1,7;6,1;Pip;5;;;;py³ piaszczysty, jasnoszary;m/nw;pl;IID;;0,3
+153;15;;15;;;;;;;;;;;
+154;0;0,1;0,1;Gb;3;;;;gleba, brunatna;w;;;;
+154;0,1;1,7;1,8;Pd//Pg;4;;;;piasek drobny, jasnobr¹zowy przewarstwiony piaskiem gliniastym;w;ln;ID;0,3;
+154;8,7;0,8;9,5;Ps;4;;;;piasek œredni, jasnobr¹zowy;nw;ln;ID;0,25;
+154;10,05;0,55;10,6;Ppi;4;10,05;;;piasek pylasty, ciemnoszary;nw;zg;IA;0,69;
+154;1,8;2,05;3,85;Ps;4;;;;piasek œredni, jasnobr¹zowy;w;szg;IC;0,46;
+154;3,85;0,75;4,6;Ps;4;;;;piasek œredni, jasnobr¹zowy;w;szg;IB;0,56;
+154;6,4;0,85;7,25;Ps;4;;;;piasek œredni, jasnobr¹zowy;nw;szg;IC;0,47;
+154;7,25;0,6;7,85;Ps;4;;;;piasek œredni, jasnobr¹zowy;nw;zg;IA;0,67;
+154;7,85;0,85;8,7;Ps;4;;;;piasek œredni, jasnobr¹zowy;nw;szg;IB;0,5;
+154;9,5;0,35;9,85;Ps;4;;;;piasek œredni, jasnobr¹zowo-szary;nw;szg;IC;0,49;
+154;11,45;0,85;12,3;Ps;4;11,45;;;piasek œredni, szary;nw;szg;IB;0,61;
+154;12,3;1,7;14;Ps;4;11,45;;;piasek œredni, szary;nw;zg;IA;0,78;
+154;14;2,5;16,5;Ps;4;11,45;;;piasek œredni, szary;nw;bzg;IA;0,87;
+154;4,6;1,8;6,4;Ps/Pr;4;4,6;4,6;;piasek œredni, jasnobr¹zowo-¿ó³ty na pograniczu piasku grubego;nw;zg;IA;0,67;
+154;10,6;0,85;11,45;Ipi//Pip//Ppi+H;5;;;;i³ pylasty, szary przewarstwiony py³em piaszczystym i piaskiem pylastym z domieszk¹ humusu;w;pl;IIIB;;0,32
+154;9,85;0,2;10,05;Pip+H;5;;;;py³ piaszczysty, ciemnoszary z domieszk¹ humusu;w;pl;IID;;0,34
+154;16,5;;16,5;;;;;;;;;;;
+149A;0;0,2;0,2;Gb;3;;;;gleba, czarna;w;;;;
+149A;12;3;15;Pr;4;;;;piasek gruby, jasnoszary;nw;szg;IB;0,5;
+149A;1;1;2;Ps;4;1,2;1,2;;piasek œredni, jasnoszary;w/nw;szg;IC;0,4;
+149A;3;2,5;5,5;Ps;4;;;;piasek œredni, jasnoszary;nw;szg;IB;0,5;
+149A;6;6;12;Ps;4;;;;piasek œredni, jasnoszary;nw;szg;IB;0,5;
+149A;5,5;0,5;6;Ps//PiH;4;;;;piasek œredni, jasnoszary przewarstwiony py³em próchnicznym;nw;szg;IB;0,5;
+149A;2;1;3;Ps+¯;4;;;;piasek œredni + ¿wir, jasnoszary;nw;szg;IB;0,5;
+149A;0,2;0,5;0,7;Pi;5;;;;py³, jasnoszary;w;tpl;IIC;;0,2
+149A;0,7;0,3;1;Pi//Ps;5;;;;py³, jasnoszary przewarstwiony piaskiem œrednim;w;tpl;IIC;;0,2
+149A;15;;15;;;;;;;;;;;
+1b;0;0,7;0,7;nN;2;;;;nasyp niekontrolowany, br¹zowy;mw;;;;
+1b;0,7;0,3;1;Ps;18;;;;piasek œredni, jasnobr¹zowy;mw;ln;XIE;0,35;
+1b;1;0,5;1,5;Ps;18;;;;piasek œredni, jasnobr¹zowy;mw;ln;XIE;0,27;
+1b;3,2;0,3;3,5;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, br¹zowa z domieszk¹ rumoszu;w;pl;XIVG;;0,43
+1b;3,5;0,3;3,8;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, br¹zowa z domieszk¹ rumoszu;w;pl;XIVG;;0,35
+1b;1,5;1;2,5;Ps//Pg;18;;;;piasek œredni, jasnobr¹zowy przewarstwiony piaskiem gliniastym;w;szg;XID;0,45;
+1b;2,5;0,2;2,7;G;19;;;;glina, br¹zowa;w;pl;XD;;0,31
+1b;2,7;0,5;3,2;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, br¹zowa z domieszk¹ rumoszu;mw;tpl;XIVE;;0,17
+1b;3,8;2;5,8;KWg(Pi)+KR;31;;;;zwietrzelina gliniasta, br¹zowa z domieszk¹ rumoszu;mw;tpl;XIVC;;0,02
+1b;5,8;;5,8;;;;;;;;;;;

@@ -1,0 +1,18 @@
+2. Najważniejsze funkcje i skróty klawiszowe VS Code dla początkujących
+Ctrl + Shift + P – otwiera Command Palette (centralna paleta poleceń).
+
+Ctrl + ` – otwiera/zamyka terminal wbudowany.
+
+Ctrl + B – przełączanie paska bocznego (sidebar).
+
+Ctrl + P – szybkie wyszukiwanie plików w projekcie.
+
+Ctrl + Shift + F – wyszukiwanie tekstu we wszystkich plikach.
+
+Ctrl + / – komentowanie lub odkomentowanie zaznaczonego tekstu.
+
+F2 – zmiana nazwy zmiennej/funkcji/projektu ze zaktualizowaniem we wszystkich miejscach.
+
+Shift + Alt + Up/Down – kopiowanie bieżącej linii w górę/dół.
+
+Ctrl + Space – wywołanie podpowiedzi składni/podpowiedzi kodu.
